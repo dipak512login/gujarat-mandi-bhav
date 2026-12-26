@@ -9,24 +9,94 @@
   "fetched_at_ist": "2026-12-26T13:20:00+05:30",
   "status": "current",
   "systems": [
-    {"name": "Western Disturbance", "detail": "Cyclonic circulation over Afghanistan and adjoining Pakistan, 3.1-5.8 km; trough aloft axis 7.6 km. Persists."},
-    {"name": "Induced cyclonic circulation", "detail": "Over southwest Rajasthan and neighbourhood, 0.9-1.5 km. Closest system to Gujarat. Persists."},
-    {"name": "Trough", "detail": "North Pakistan to Northeast Arabian Sea across southwest Rajasthan circulation, up to 1.5 km. Persists."},
-    {"name": "Fresh Western Disturbance", "detail": "Likely to affect Western Himalayan region on 31 Dec 2026."}
+    {
+      "name": "Western Disturbance",
+      "name_gu": "પશ્ચિમી વિક્ષોભ",
+      "where_gu": "અફઘાનિસ્તાન અને નજીકના પાકિસ્તાન ઉપર",
+      "detail": "Cyclonic circulation over Afghanistan and adjoining Pakistan, 3.1-5.8 km; trough aloft axis 7.6 km. Persists."
+    },
+    {
+      "name": "Induced cyclonic circulation",
+      "name_gu": "પ્રેરિત ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "દ.પ. રાજસ્થાન ઉપર",
+      "detail": "Over southwest Rajasthan and neighbourhood, 0.9-1.5 km. Persists."
+    },
+    {
+      "name": "Trough",
+      "name_gu": "ટ્રફ",
+      "where_gu": "ઉત્તર પાકિસ્તાનથી ઈશાન અરબી સમુદ્ર સુધી",
+      "detail": "North Pakistan to Northeast Arabian Sea across southwest Rajasthan circulation, up to 1.5 km. Persists."
+    },
+    {
+      "name": "Fresh Western Disturbance",
+      "name_gu": "નવો પશ્ચિમી વિક્ષોભ",
+      "where_gu": "31 ડિસેમ્બરે પશ્ચિમ હિમાલય વિસ્તારને અસર કરી શકે છે",
+      "detail": "Likely to affect Western Himalayan region on 31 Dec 2026."
+    }
   ],
   "gujarat": {
     "rain": "No rain warning for Gujarat Region or Saurashtra & Kutch on any day 26 Dec-1 Jan. Annexed 7-day rainfall table (dated 25-31 Dec, lags one day) shows DRY for both subdivisions.",
     "warnings": [
-      {"date": "2026-12-26", "warning": null, "note": "No warning for Gujarat."},
-      {"date": "2026-12-27", "warning": "Cold wave in isolated pockets over Saurashtra & Kutch"},
-      {"date": "2026-12-28", "warning": "Cold wave in isolated pockets over Saurashtra & Kutch"},
-      {"date": "2026-12-29", "warning": "Cold wave in isolated pockets over Saurashtra & Kutch; fisherman warning along/off North Gujarat and Pakistan coast adjoining northeast Arabian Sea"},
-      {"date": "2026-12-30", "warning": null},
-      {"date": "2026-12-31", "warning": null},
-      {"date": "2027-01-01", "warning": null}
+      {
+        "date": "2026-12-26",
+        "warning": null,
+        "note": "No warning for Gujarat."
+      },
+      {
+        "date": "2026-12-27",
+        "warning": "Cold wave in isolated pockets over Saurashtra & Kutch",
+        "type": "cold_wave",
+        "area": [
+          "saurashtra_kutch"
+        ],
+        "spread": "isolated"
+      },
+      {
+        "date": "2026-12-28",
+        "warning": "Cold wave in isolated pockets over Saurashtra & Kutch",
+        "type": "cold_wave",
+        "area": [
+          "saurashtra_kutch"
+        ],
+        "spread": "isolated"
+      },
+      {
+        "date": "2026-12-29",
+        "warning": "Cold wave in isolated pockets over Saurashtra & Kutch",
+        "type": "cold_wave",
+        "area": [
+          "saurashtra_kutch"
+        ],
+        "spread": "isolated"
+      },
+      {
+        "date": "2026-12-29",
+        "warning": "Fisherman warning along and off North Gujarat and Pakistan coast adjoining northeast Arabian Sea",
+        "type": "fishermen",
+        "area": [
+          "north_gujarat_coast"
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "warning": null
+      },
+      {
+        "date": "2026-12-31",
+        "warning": null
+      },
+      {
+        "date": "2027-01-01",
+        "warning": null
+      }
     ],
     "temperature": "No significant change in minimum temperature till 26 Dec, gradual fall 2-4C during 27-29 Dec, gradual rise 2-4C thereafter.",
+    "temperature_gu": "27–29 ડિસેમ્બરે લઘુતમ તાપમાન 2–4° ઘટશે, પછી 2–4° વધશે.",
     "fisherman": "North Gujarat coast warning only on 29 Dec; other Arabian Sea areas listed in bulletin."
   },
-  "caveats": ["Annexed rainfall table dated 25-31 Dec lags main bulletin by one day.", "Realised rainfall map covers 24-25 Dec, not past 24h before issue.", "No absolute Gujarat max/min values in bulletin text."]
+  "caveats": [
+    "Annexed rainfall table dated 25-31 Dec lags main bulletin by one day.",
+    "Realised rainfall map covers 24-25 Dec, not past 24h before issue.",
+    "No absolute Gujarat max/min values in bulletin text."
+  ]
 }
