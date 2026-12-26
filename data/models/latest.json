@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "fetched_at_ist": "2026-12-26T11:05:00+05:30",
+  "status": "current",
+  "models": ["ECMWF IFS", "NOAA GFS", "DWD ICON", "UKMO", "ECMWF AIFS", "ECMWF 51-member ensemble"],
+  "source_note": "Model values via Open-Meteo where available; some model endpoints were unavailable at fetch, recorded per city. Do not treat missing model as agreement.",
+  "verdict_gu": "બધાં ઉપલબ્ધ મોડેલ ગુજરાતમાં વરસાદ નહીં એ બાબતે સહમત છે. મુખ્ય વાત ઠંડી છે, ખાસ કરીને 27-29 ડિસેમ્બરે સૌરાષ્ટ્ર-કચ્છમાં શીતલહેરની શક્યતા.",
+  "agreement": {"rain": "All available models 0 mm for checked Gujarat cities next 4 days", "temperature": "Ahmedabad/Rajkot within about 1C of site forecast; Surat spread wider", "confidence": "High for dry, medium for exact minimum temperature"},
+  "cities": [
+    {"id":"ahmedabad","name_gu":"અમદાવાદ","site_today":{"max":25,"min":15,"rain_mm":0},"models":{"ICON":{"max":24.6,"min":14.0,"rain_mm":0},"UKMO":{"max":25.7,"min":14.5,"rain_mm":0}},"note":"ECMWF/GFS endpoint unavailable at fetch"},
+    {"id":"rajkot","name_gu":"રાજકોટ","site_today":{"max":23,"min":13,"rain_mm":0},"models":{"ECMWF":{"max":23.2,"min":12.7,"rain_mm":0}},"note":"Other endpoints unavailable at fetch"},
+    {"id":"surat","name_gu":"સુરત","site_today":{"max":26,"min":18,"rain_mm":0},"models":{"ECMWF":{"max":24.9,"min":17.8,"rain_mm":0},"GFS":{"max":25.8,"min":19.4,"rain_mm":0},"ICON":{"max":25.3,"min":16.5,"rain_mm":0},"UKMO":{"max":27.2,"min":16.7,"rain_mm":0}}},
+    {"id":"kutch","name_gu":"કચ્છ","site_today":{"max":23,"min":12,"rain_mm":0},"ensemble":"51/51 no rain, 5/5 models no rain, temperature spread about 2.1C"}
+  ],
+  "what_would_change": "Moisture increase from Arabian Sea or trough extending south over Saurashtra/South Gujarat; currently dry winds and low dew points argue against rain.",
+  "claude_use": "Combine with data/imd/latest.json. IMD warning overrides models. Show agreement in one Gujarati line; show disagreement honestly; never average away a warning."
+}
