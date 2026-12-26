@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "source": "IMD All India Weather Forecast Bulletin",
+  "source_url": "https://city.imd.gov.in/mausam_admin/api/v1/latest/nwfc/aiwfb",
+  "issue_date": "2026-12-26",
+  "issue_time_ist": "14:15",
+  "issue_label": "MID-DAY",
+  "analysis_based_on_ist": "08:30",
+  "fetched_at_ist": "2026-12-26T14:48:00+05:30",
+  "status": "current",
+  "systems": [
+    {
+      "detail": "Cyclonic circulation over Afghanistan and adjoining Pakistan, 3.1-5.8 km; trough aloft axis at 7.6 km roughly between Long. 70°E & Lat. 36°N and Long. 64°E & Lat. 18°N. Persists.",
+      "name": "Western Disturbance",
+      "name_gu": "પશ્ચિમી વિક્ષોભ",
+      "where_gu": "અફઘાનિસ્તાન અને નજીકના પાકિસ્તાન ઉપર"
+    },
+    {
+      "detail": "Over southwest Rajasthan and neighbourhood, extending up to 1.5 km. Persists.",
+      "name": "Induced cyclonic circulation",
+      "name_gu": "પ્રેરિત ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "દ.પ. રાજસ્થાન ઉપર"
+    },
+    {
+      "detail": "North Pakistan to Northeast Arabian Sea across southwest Rajasthan induced cyclonic circulation, extending up to 1.5 km. Persists.",
+      "name": "Trough",
+      "name_gu": "ટ્રફ",
+      "where_gu": "ઉત્તર પાકિસ્તાનથી ઈશાન અરબી સમુદ્ર સુધી"
+    },
+    {
+      "detail": "Fresh active Western Disturbance likely to affect Western Himalayan region on 31 Dec 2026.",
+      "name": "Fresh Western Disturbance",
+      "name_gu": "નવો પશ્ચિમી વિક્ષોભ",
+      "where_gu": "31 ડિસેમ્બરે પશ્ચિમ હિમાલય વિસ્તારને અસર કરી શકે છે"
+    }
+  ],
+  "gujarat": {
+    "warnings": [
+      {
+        "area": [
+          "saurashtra_kutch"
+        ],
+        "date": "2026-12-26",
+        "spread": "isolated",
+        "type": "cold_wave",
+        "warning": "Cold wave conditions very likely in isolated pockets over Saurashtra & Kutch"
+      },
+      {
+        "area": [
+          "saurashtra_kutch"
+        ],
+        "date": "2026-12-27",
+        "spread": "isolated",
+        "type": "cold_wave",
+        "warning": "Cold wave conditions very likely in isolated pockets over Saurashtra & Kutch"
+      },
+      {
+        "area": [
+          "saurashtra_kutch"
+        ],
+        "date": "2026-12-28",
+        "spread": "isolated",
+        "type": "cold_wave",
+        "warning": "Cold wave conditions very likely in isolated pockets over Saurashtra & Kutch"
+      },
+      {
+        "area": [
+          "north_gujarat_coast"
+        ],
+        "date": "2026-12-29",
+        "type": "fishermen",
+        "warning": "Fisherman warning along and off North Gujarat and Pakistan coast adjoining northeast Arabian Sea"
+      },
+      {
+        "area": [
+          "north_gujarat_coast"
+        ],
+        "date": "2026-12-30",
+        "type": "fishermen",
+        "warning": "Fisherman warning along and off North Gujarat and Pakistan coast adjoining northeast Arabian Sea"
+      },
+      {
+        "area": [
+          "north_gujarat_coast"
+        ],
+        "date": "2026-12-31",
+        "type": "fishermen",
+        "warning": "Fisherman warning along and off North Gujarat and Pakistan coast adjoining northeast Arabian Sea"
+      },
+      {
+        "date": "2027-01-01",
+        "warning": null
+      }
+    ],
+    "temperature": "Gradual fall in minimum temperature likely over Gujarat State by 2-3C till 28 Dec and gradual rise by 2-3C thereafter.",
+    "temperature_gu": "28 ડિસેમ્બર સુધી ગુજરાતમાં લઘુતમ તાપમાન ધીમે ધીમે 2–3° ઘટશે અને પછી ધીમે ધીમે 2–3° વધશે.",
+    "rain": "No rain warning for Gujarat Region or Saurashtra & Kutch on any day 26 Dec-1 Jan. 7-day rainfall forecast shows DRY for both subdivisions on all seven days.",
+    "fisherman": "Along and off North Gujarat and Pakistan coast adjoining northeast Arabian Sea during 29-31 Dec; other Arabian Sea areas listed in bulletin."
+  },
+  "caveats": [
+    "Bulletin prints Time of Issue: 0215 hours IST (MID-DAY); recorded here as 14:15 IST.",
+    "No absolute Gujarat max/min values in bulletin text."
+  ]
+}
