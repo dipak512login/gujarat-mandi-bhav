@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at_ist": "2026-12-26 09:01",
+  "updated_at_ist": "2026-12-26 21:21",
   "unit": "20kg",
   "unit_gu": "20 કિલો",
-  "note_gu": "સવારે મોટાભાગના ભાવ ગઈકાલના બંધ ભાવ હોય છે. દરેક ભાવ સાથે APMC, તારીખ અને સ્ત્રોત જુઓ.",
+  "note_gu": "સાંજે આજના બંધ ભાવ છે. જ્યાં આજનો અહેવાલ નથી ત્યાં છેલ્લો ઉપલબ્ધ અહેવાલ તેની સાચી તારીખ સાથે આપ્યો છે. દરેક ભાવ સાથે APMC, તારીખ અને સ્ત્રોત જુઓ.",
   "markets": [
     {
       "id": "unjha",
@@ -12,7 +12,7 @@
       "district_gu": "મહેસાણા",
       "region_id": "north-gujarat",
       "region_gu": "ઉત્તર ગુજરાત",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "status": "reported",
       "source": "agmarknet",
       "source_gu": "Agmarknet",
@@ -20,37 +20,37 @@
         {
           "id": "cumin",
           "crop_gu": "જીરું",
-          "min_20kg": 4026,
-          "modal_20kg": 4860,
-          "max_20kg": 5300
+          "min_20kg": 4060,
+          "modal_20kg": 4870,
+          "max_20kg": 5050
         },
         {
           "id": "sesame",
           "crop_gu": "તલ",
-          "min_20kg": 2770,
-          "modal_20kg": 2770,
-          "max_20kg": 2770
+          "min_20kg": 2785,
+          "modal_20kg": 2785,
+          "max_20kg": 2785
         },
         {
           "id": "fennel",
           "crop_gu": "વરિયાળી",
-          "min_20kg": 2455,
-          "modal_20kg": 2900,
-          "max_20kg": 5100
+          "min_20kg": 2300,
+          "modal_20kg": 3100,
+          "max_20kg": 6400
         },
         {
           "id": "ajwain",
           "crop_gu": "અજમો",
-          "min_20kg": 2000,
+          "min_20kg": 500,
           "modal_20kg": 3300,
-          "max_20kg": 3580
+          "max_20kg": 3850
         },
         {
           "id": "isabgol",
           "crop_gu": "ઈસબગુલ",
-          "min_20kg": 2320,
-          "modal_20kg": 3270,
-          "max_20kg": 3765
+          "min_20kg": 2460,
+          "modal_20kg": 3280,
+          "max_20kg": 3755
         }
       ]
     },
@@ -61,7 +61,7 @@
       "district_gu": "મહેસાણા",
       "region_id": "north-gujarat",
       "region_gu": "ઉત્તર ગુજરાત",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "status": "reported",
       "source": "agmarknet",
       "source_gu": "Agmarknet",
@@ -69,9 +69,9 @@
         {
           "id": "castor",
           "crop_gu": "એરંડા",
-          "min_20kg": 1545,
-          "modal_20kg": 1548,
-          "max_20kg": 1550
+          "min_20kg": 1521,
+          "modal_20kg": 1530,
+          "max_20kg": 1542
         },
         {
           "id": "wheat",
@@ -83,8 +83,8 @@
         {
           "id": "bajra",
           "crop_gu": "બાજરી",
-          "min_20kg": 460,
-          "modal_20kg": 495,
+          "min_20kg": 500,
+          "modal_20kg": 500,
           "max_20kg": 500
         }
       ]
@@ -96,7 +96,7 @@
       "district_gu": "મહેસાણા",
       "region_id": "north-gujarat",
       "region_gu": "ઉત્તર ગુજરાત",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "status": "reported",
       "source": "agmarknet",
       "source_gu": "Agmarknet",
@@ -105,28 +105,21 @@
           "id": "cotton",
           "crop_gu": "કપાસ",
           "min_20kg": 1700,
-          "modal_20kg": 1832,
-          "max_20kg": 1964
-        },
-        {
-          "id": "castor",
-          "crop_gu": "એરંડા",
-          "min_20kg": 1426,
-          "modal_20kg": 1513,
-          "max_20kg": 1600
+          "modal_20kg": 1836,
+          "max_20kg": 1972
         },
         {
           "id": "wheat",
           "crop_gu": "ઘઉં",
-          "min_20kg": 540,
-          "modal_20kg": 589,
-          "max_20kg": 639
+          "min_20kg": 520,
+          "modal_20kg": 582,
+          "max_20kg": 644
         },
         {
           "id": "bajra",
           "crop_gu": "બાજરી",
-          "min_20kg": 485,
-          "modal_20kg": 518,
+          "min_20kg": 463,
+          "modal_20kg": 507,
           "max_20kg": 551
         }
       ]
@@ -138,7 +131,7 @@
       "district_gu": "બનાસકાંઠા",
       "region_id": "north-gujarat",
       "region_gu": "ઉત્તર ગુજરાત",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "status": "reported",
       "source": "agmarknet",
       "source_gu": "Agmarknet",
@@ -146,44 +139,37 @@
         {
           "id": "groundnut",
           "crop_gu": "મગફળી",
-          "min_20kg": 1211,
+          "min_20kg": 1151,
           "modal_20kg": 1550,
-          "max_20kg": 1821
+          "max_20kg": 1851
         },
         {
           "id": "castor",
           "crop_gu": "એરંડા",
-          "min_20kg": 1525,
+          "min_20kg": 1500,
           "modal_20kg": 1535,
-          "max_20kg": 1540
+          "max_20kg": 1541
         },
         {
           "id": "mustard",
           "crop_gu": "રાઈ",
-          "min_20kg": 1621,
-          "modal_20kg": 1621,
-          "max_20kg": 1621
+          "min_20kg": 1600,
+          "modal_20kg": 1610,
+          "max_20kg": 1611
         },
         {
           "id": "sesame",
           "crop_gu": "તલ",
-          "min_20kg": 2821,
-          "modal_20kg": 2950,
-          "max_20kg": 3000
+          "min_20kg": 2800,
+          "modal_20kg": 2800,
+          "max_20kg": 2800
         },
         {
           "id": "wheat",
           "crop_gu": "ઘઉં",
-          "min_20kg": 520,
-          "modal_20kg": 560,
-          "max_20kg": 570
-        },
-        {
-          "id": "bajra",
-          "crop_gu": "બાજરી",
-          "min_20kg": 511,
-          "modal_20kg": 565,
-          "max_20kg": 580
+          "min_20kg": 577,
+          "modal_20kg": 600,
+          "max_20kg": 616
         }
       ]
     },
@@ -194,7 +180,7 @@
       "district_gu": "બનાસકાંઠા",
       "region_id": "north-gujarat",
       "region_gu": "ઉત્તર ગુજરાત",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "status": "reported",
       "source": "agmarknet",
       "source_gu": "Agmarknet",
@@ -202,37 +188,37 @@
         {
           "id": "groundnut",
           "crop_gu": "મગફળી",
-          "min_20kg": 1572,
-          "modal_20kg": 1572,
-          "max_20kg": 1572
+          "min_20kg": 1625,
+          "modal_20kg": 1625,
+          "max_20kg": 1625
         },
         {
           "id": "castor",
           "crop_gu": "એરંડા",
-          "min_20kg": 1517,
-          "modal_20kg": 1517,
-          "max_20kg": 1517
+          "min_20kg": 1515,
+          "modal_20kg": 1515,
+          "max_20kg": 1515
         },
         {
           "id": "guar-seed",
           "crop_gu": "ગુવાર",
-          "min_20kg": 1484,
-          "modal_20kg": 1484,
-          "max_20kg": 1484
+          "min_20kg": 1423,
+          "modal_20kg": 1423,
+          "max_20kg": 1423
         },
         {
           "id": "wheat",
           "crop_gu": "ઘઉં",
-          "min_20kg": 593,
-          "modal_20kg": 593,
-          "max_20kg": 593
+          "min_20kg": 590,
+          "modal_20kg": 590,
+          "max_20kg": 590
         },
         {
           "id": "bajra",
           "crop_gu": "બાજરી",
-          "min_20kg": 545,
-          "modal_20kg": 545,
-          "max_20kg": 545
+          "min_20kg": 537,
+          "modal_20kg": 537,
+          "max_20kg": 537
         }
       ]
     },
@@ -243,7 +229,7 @@
       "district_gu": "રાજકોટ",
       "region_id": "saurashtra-kutch",
       "region_gu": "સૌરાષ્ટ્ર અને કચ્છ",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "status": "reported",
       "source": "agmarknet",
       "source_gu": "Agmarknet",
@@ -251,30 +237,30 @@
         {
           "id": "cotton",
           "crop_gu": "કપાસ",
-          "min_20kg": 1805,
-          "modal_20kg": 1915,
-          "max_20kg": 2000
+          "min_20kg": 1840,
+          "modal_20kg": 1925,
+          "max_20kg": 2021
         },
         {
           "id": "groundnut",
           "crop_gu": "મગફળી",
-          "min_20kg": 1220,
-          "modal_20kg": 1565,
-          "max_20kg": 1621
+          "min_20kg": 1215,
+          "modal_20kg": 1525,
+          "max_20kg": 1615
         },
         {
           "id": "castor",
           "crop_gu": "એરંડા",
-          "min_20kg": 1160,
-          "modal_20kg": 1400,
-          "max_20kg": 1528
+          "min_20kg": 1020,
+          "modal_20kg": 1470,
+          "max_20kg": 1506
         },
         {
           "id": "wheat",
           "crop_gu": "ઘઉં",
-          "min_20kg": 547,
-          "modal_20kg": 607,
-          "max_20kg": 664
+          "min_20kg": 555,
+          "modal_20kg": 615,
+          "max_20kg": 731
         }
       ]
     },
@@ -313,7 +299,7 @@
       "district_gu": "અમરેલી",
       "region_id": "saurashtra-kutch",
       "region_gu": "સૌરાષ્ટ્ર અને કચ્છ",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "status": "reported",
       "source": "agmarknet",
       "source_gu": "Agmarknet",
@@ -321,30 +307,30 @@
         {
           "id": "cotton",
           "crop_gu": "કપાસ",
-          "min_20kg": 1245,
-          "modal_20kg": 1955,
-          "max_20kg": 1995
+          "min_20kg": 1250,
+          "modal_20kg": 1950,
+          "max_20kg": 1990
         },
         {
           "id": "groundnut",
           "crop_gu": "મગફળી",
-          "min_20kg": 1170,
-          "modal_20kg": 1495,
-          "max_20kg": 1600
+          "min_20kg": 1150,
+          "modal_20kg": 1500,
+          "max_20kg": 1575
         },
         {
           "id": "castor",
           "crop_gu": "એરંડા",
-          "min_20kg": 1010,
+          "min_20kg": 1000,
           "modal_20kg": 1490,
-          "max_20kg": 1515
+          "max_20kg": 1510
         },
         {
           "id": "wheat",
           "crop_gu": "ઘઉં",
-          "min_20kg": 550,
-          "modal_20kg": 605,
-          "max_20kg": 630
+          "min_20kg": 560,
+          "modal_20kg": 595,
+          "max_20kg": 645
         }
       ]
     },
@@ -355,7 +341,7 @@
       "district_gu": "ભાવનગર",
       "region_id": "saurashtra-kutch",
       "region_gu": "સૌરાષ્ટ્ર અને કચ્છ",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "status": "reported",
       "source": "agmarknet",
       "source_gu": "Agmarknet",
@@ -363,30 +349,30 @@
         {
           "id": "cotton",
           "crop_gu": "કપાસ",
-          "min_20kg": 1898,
-          "modal_20kg": 1933,
-          "max_20kg": 1968
+          "min_20kg": 1848,
+          "modal_20kg": 1903,
+          "max_20kg": 1958
         },
         {
           "id": "groundnut",
           "crop_gu": "મગફળી",
-          "min_20kg": 1289,
-          "modal_20kg": 1359,
-          "max_20kg": 1600
+          "min_20kg": 1190,
+          "modal_20kg": 1314,
+          "max_20kg": 1437
         },
         {
           "id": "wheat",
           "crop_gu": "ઘઉં",
-          "min_20kg": 407,
-          "modal_20kg": 544,
-          "max_20kg": 681
+          "min_20kg": 547,
+          "modal_20kg": 619,
+          "max_20kg": 691
         },
         {
           "id": "onion",
           "crop_gu": "ડુંગળી",
           "min_20kg": 241,
-          "modal_20kg": 421,
-          "max_20kg": 601
+          "modal_20kg": 432,
+          "max_20kg": 622
         }
       ]
     },
@@ -425,45 +411,17 @@
       "district_gu": "અમદાવાદ",
       "region_id": "central-south-gujarat",
       "region_gu": "મધ્ય અને દક્ષિણ ગુજરાત",
-      "date": "2026-12-24",
-      "status": "latest-available",
+      "date": "2026-12-26",
+      "status": "reported",
       "source": "agmarknet",
       "source_gu": "Agmarknet",
       "crops": [
         {
           "id": "tomato",
           "crop_gu": "ટામેટા",
-          "min_20kg": 80,
-          "modal_20kg": 220,
-          "max_20kg": 320
-        },
-        {
-          "id": "brinjal",
-          "crop_gu": "રીંગણ",
-          "min_20kg": 140,
-          "modal_20kg": 340,
-          "max_20kg": 450
-        },
-        {
-          "id": "green-chilli",
-          "crop_gu": "લીલા મરચા",
-          "min_20kg": 500,
-          "modal_20kg": 660,
-          "max_20kg": 700
-        },
-        {
-          "id": "cabbage",
-          "crop_gu": "કોબી",
-          "min_20kg": 80,
-          "modal_20kg": 170,
-          "max_20kg": 200
-        },
-        {
-          "id": "carrot",
-          "crop_gu": "ગાજર",
-          "min_20kg": 300,
-          "modal_20kg": 450,
-          "max_20kg": 480
+          "min_20kg": 100,
+          "modal_20kg": 250,
+          "max_20kg": 300
         }
       ]
     },
@@ -491,7 +449,7 @@
           "crop_gu": "વટાણા",
           "min_20kg": 400,
           "modal_20kg": 500,
-          "max_20kg": 500
+          "max_20kg": 600
         },
         {
           "id": "pumpkin",
@@ -524,7 +482,7 @@
       "region_id": "central-south-gujarat",
       "region_gu": "મધ્ય અને દક્ષિણ ગુજરાત",
       "date": "2026-12-25",
-      "status": "reported",
+      "status": "latest-available",
       "source": "agmarknet",
       "source_gu": "Agmarknet",
       "crops": [
@@ -572,32 +530,11 @@
       "district_gu": "સુરત",
       "region_id": "central-south-gujarat",
       "region_gu": "મધ્ય અને દક્ષિણ ગુજરાત",
-      "date": "2026-12-24",
-      "status": "latest-available",
+      "date": "2026-12-26",
+      "status": "reported",
       "source": "agmarknet",
       "source_gu": "Agmarknet",
       "crops": [
-        {
-          "id": "onion",
-          "crop_gu": "ડુંગળી",
-          "min_20kg": 180,
-          "modal_20kg": 410,
-          "max_20kg": 640
-        },
-        {
-          "id": "potato",
-          "crop_gu": "બટાકા",
-          "min_20kg": 80,
-          "modal_20kg": 215,
-          "max_20kg": 350
-        },
-        {
-          "id": "tomato",
-          "crop_gu": "ટામેટા",
-          "min_20kg": 100,
-          "modal_20kg": 230,
-          "max_20kg": 360
-        },
         {
           "id": "brinjal",
           "crop_gu": "રીંગણ",
@@ -621,31 +558,31 @@
       "district_gu": "નવસારી",
       "region_id": "central-south-gujarat",
       "region_gu": "મધ્ય અને દક્ષિણ ગુજરાત",
-      "date": "2026-12-24",
-      "status": "latest-available",
+      "date": "2026-12-26",
+      "status": "reported",
       "source": "agmarknet",
       "source_gu": "Agmarknet",
       "crops": [
         {
           "id": "onion",
           "crop_gu": "ડુંગળી",
-          "min_20kg": 320,
-          "modal_20kg": 440,
-          "max_20kg": 560
+          "min_20kg": 280,
+          "modal_20kg": 390,
+          "max_20kg": 500
         },
         {
           "id": "potato",
           "crop_gu": "બટાકા",
           "min_20kg": 120,
-          "modal_20kg": 250,
-          "max_20kg": 380
+          "modal_20kg": 240,
+          "max_20kg": 360
         },
         {
           "id": "tomato",
           "crop_gu": "ટામેટા",
-          "min_20kg": 150,
-          "modal_20kg": 250,
-          "max_20kg": 350
+          "min_20kg": 200,
+          "modal_20kg": 300,
+          "max_20kg": 400
         },
         {
           "id": "brinjal",
@@ -657,9 +594,9 @@
         {
           "id": "green-chilli",
           "crop_gu": "લીલા મરચા",
-          "min_20kg": 600,
-          "modal_20kg": 650,
-          "max_20kg": 700
+          "min_20kg": 500,
+          "modal_20kg": 750,
+          "max_20kg": 1000
         }
       ]
     }
