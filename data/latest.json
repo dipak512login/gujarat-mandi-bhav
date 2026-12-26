@@ -1,23 +1,54 @@
-{"schema_version":2,"updated_at_ist":"2026-12-26 07:23","unit":"20kg","unit_gu":"20 કિલો","note_gu":"સવારે મોટાભાગના ભાવ ગઈકાલના બંધ ભાવ હોય છે. દરેક ભાવ સાથે APMC, તારીખ અને સ્ત્રોત જુઓ.","markets":[
+{"schema_version":2,"updated_at_ist":"2026-12-26 07:35","unit":"20kg","unit_gu":"20 કિલો","note_gu":"સવારે મોટાભાગના ભાવ ગઈકાલના બંધ ભાવ હોય છે. દરેક ભાવ સાથે APMC, તારીખ અને સ્ત્રોત જુઓ.","markets":[
 {"id":"unjha","apmc_gu":"ઊંઝા","district_id":"mehsana","district_gu":"મહેસાણા","region_id":"north-gujarat","region_gu":"ઉત્તર ગુજરાત","date":"2026-12-25","status":"reported","source":"agmarknet","source_gu":"Agmarknet","crops":[
 {"id":"cumin","crop_gu":"જીરું","min_20kg":4026,"modal_20kg":4860,"max_20kg":5300},
 {"id":"sesame","crop_gu":"તલ","min_20kg":2770,"modal_20kg":2770,"max_20kg":2770},
 {"id":"fennel","crop_gu":"વરિયાળી","min_20kg":2455,"modal_20kg":2900,"max_20kg":5100},
 {"id":"ajwain","crop_gu":"અજમો","min_20kg":2000,"modal_20kg":3300,"max_20kg":3580},
 {"id":"isabgol","crop_gu":"ઈસબગુલ","min_20kg":2320,"modal_20kg":3270,"max_20kg":3765}]},
+{"id":"mehsana","apmc_gu":"મહેસાણા","district_id":"mehsana","district_gu":"મહેસાણા","region_id":"north-gujarat","region_gu":"ઉત્તર ગુજરાત","date":"2026-12-25","status":"reported","source":"agmarknet","source_gu":"Agmarknet","crops":[
+{"id":"castor","crop_gu":"એરંડા","min_20kg":1545,"modal_20kg":1548,"max_20kg":1550},
+{"id":"wheat","crop_gu":"ઘઉં","min_20kg":550,"modal_20kg":600,"max_20kg":615},
+{"id":"bajra","crop_gu":"બાજરી","min_20kg":460,"modal_20kg":495,"max_20kg":500}]},
 {"id":"visnagar","apmc_gu":"વિસનગર","district_id":"mehsana","district_gu":"મહેસાણા","region_id":"north-gujarat","region_gu":"ઉત્તર ગુજરાત","date":"2026-12-25","status":"reported","source":"agmarknet","source_gu":"Agmarknet","crops":[
 {"id":"cotton","crop_gu":"કપાસ","min_20kg":1700,"modal_20kg":1832,"max_20kg":1964},
 {"id":"castor","crop_gu":"એરંડા","min_20kg":1426,"modal_20kg":1513,"max_20kg":1600},
 {"id":"wheat","crop_gu":"ઘઉં","min_20kg":540,"modal_20kg":589,"max_20kg":639},
 {"id":"bajra","crop_gu":"બાજરી","min_20kg":485,"modal_20kg":518,"max_20kg":551}]},
+{"id":"deesa","apmc_gu":"ડીસા","district_id":"banaskantha","district_gu":"બનાસકાંઠા","region_id":"north-gujarat","region_gu":"ઉત્તર ગુજરાત","date":"2026-12-25","status":"reported","source":"agmarknet","source_gu":"Agmarknet","crops":[
+{"id":"groundnut","crop_gu":"મગફળી","min_20kg":1211,"modal_20kg":1550,"max_20kg":1821},
+{"id":"castor","crop_gu":"એરંડા","min_20kg":1525,"modal_20kg":1535,"max_20kg":1540},
+{"id":"mustard","crop_gu":"રાઈ","min_20kg":1621,"modal_20kg":1621,"max_20kg":1621},
+{"id":"sesame","crop_gu":"તલ","min_20kg":2821,"modal_20kg":2950,"max_20kg":3000},
+{"id":"wheat","crop_gu":"ઘઉં","min_20kg":520,"modal_20kg":560,"max_20kg":570},
+{"id":"bajra","crop_gu":"બાજરી","min_20kg":511,"modal_20kg":565,"max_20kg":580}]},
+{"id":"palanpur","apmc_gu":"પાલનપુર","district_id":"banaskantha","district_gu":"બનાસકાંઠા","region_id":"north-gujarat","region_gu":"ઉત્તર ગુજરાત","date":"2026-12-25","status":"reported","source":"agmarknet","source_gu":"Agmarknet","crops":[
+{"id":"groundnut","crop_gu":"મગફળી","min_20kg":1572,"modal_20kg":1572,"max_20kg":1572},
+{"id":"castor","crop_gu":"એરંડા","min_20kg":1517,"modal_20kg":1517,"max_20kg":1517},
+{"id":"guar-seed","crop_gu":"ગુવાર","min_20kg":1484,"modal_20kg":1484,"max_20kg":1484},
+{"id":"wheat","crop_gu":"ઘઉં","min_20kg":593,"modal_20kg":593,"max_20kg":593},
+{"id":"bajra","crop_gu":"બાજરી","min_20kg":545,"modal_20kg":545,"max_20kg":545}]},
 {"id":"rajkot","apmc_gu":"રાજકોટ","district_id":"rajkot","district_gu":"રાજકોટ","region_id":"saurashtra-kutch","region_gu":"સૌરાષ્ટ્ર અને કચ્છ","date":"2026-12-25","status":"reported","source":"agmarknet","source_gu":"Agmarknet","crops":[
 {"id":"cotton","crop_gu":"કપાસ","min_20kg":1805,"modal_20kg":1915,"max_20kg":2000},
 {"id":"groundnut","crop_gu":"મગફળી","min_20kg":1220,"modal_20kg":1565,"max_20kg":1621},
 {"id":"castor","crop_gu":"એરંડા","min_20kg":1160,"modal_20kg":1400,"max_20kg":1528},
 {"id":"wheat","crop_gu":"ઘઉં","min_20kg":547,"modal_20kg":607,"max_20kg":664}]},
 {"id":"amreli","apmc_gu":"અમરેલી","district_id":"amreli","district_gu":"અમરેલી","region_id":"saurashtra-kutch","region_gu":"સૌરાષ્ટ્ર અને કચ્છ","date":"2026-12-25","status":"reported","source":"agmarknet","source_gu":"Agmarknet","crops":[
-{"id":"cotton","crop_gu":"કપાસ","min_20kg":null,"modal_20kg":1955,"max_20kg":null}]},
+{"id":"cotton","crop_gu":"કપાસ","min_20kg":1245,"modal_20kg":1955,"max_20kg":1995},
+{"id":"groundnut","crop_gu":"મગફળી","min_20kg":1170,"modal_20kg":1495,"max_20kg":1600},
+{"id":"castor","crop_gu":"એરંડા","min_20kg":1010,"modal_20kg":1490,"max_20kg":1515},
+{"id":"wheat","crop_gu":"ઘઉં","min_20kg":550,"modal_20kg":605,"max_20kg":630}]},
+{"id":"mahuva","apmc_gu":"મહુવા","district_id":"bhavnagar","district_gu":"ભાવનગર","region_id":"saurashtra-kutch","region_gu":"સૌરાષ્ટ્ર અને કચ્છ","date":"2026-12-25","status":"reported","source":"agmarknet","source_gu":"Agmarknet","crops":[
+{"id":"cotton","crop_gu":"કપાસ","min_20kg":1898,"modal_20kg":1933,"max_20kg":1968},
+{"id":"groundnut","crop_gu":"મગફળી","min_20kg":1289,"modal_20kg":1359,"max_20kg":1600},
+{"id":"wheat","crop_gu":"ઘઉં","min_20kg":407,"modal_20kg":544,"max_20kg":681},
+{"id":"onion","crop_gu":"ડુંગળી","min_20kg":241,"modal_20kg":421,"max_20kg":601}]},
+{"id":"anand","apmc_gu":"આણંદ (શાકમાર્કેટ)","district_id":"anand","district_gu":"આણંદ","region_id":"central-south-gujarat","region_gu":"મધ્ય અને દક્ષિણ ગુજરાત","date":"2026-12-25","status":"reported","source":"agmarknet","source_gu":"Agmarknet","crops":[
+{"id":"onion","crop_gu":"ડુંગળી","min_20kg":300,"modal_20kg":400,"max_20kg":500},
+{"id":"potato","crop_gu":"બટાકા","min_20kg":140,"modal_20kg":150,"max_20kg":160},
+{"id":"tomato","crop_gu":"ટામેટા","min_20kg":100,"modal_20kg":150,"max_20kg":200},
+{"id":"brinjal","crop_gu":"રીંગણ","min_20kg":200,"modal_20kg":250,"max_20kg":300},
+{"id":"green-chilli","crop_gu":"લીલા મરચા","min_20kg":500,"modal_20kg":550,"max_20kg":600}]},
 {"id":"surat","apmc_gu":"સુરત","district_id":"surat","district_gu":"સુરત","region_id":"central-south-gujarat","region_gu":"મધ્ય અને દક્ષિણ ગુજરાત","date":"2026-12-24","status":"no-prices-yet","source":"agmarknet","source_gu":"Agmarknet","crops":[]},
 {"id":"navsari","apmc_gu":"નવસારી","district_id":"navsari","district_gu":"નવસારી","region_id":"central-south-gujarat","region_gu":"મધ્ય અને દક્ષિણ ગુજરાત","date":"2026-12-24","status":"no-prices-yet","source":"agmarknet","source_gu":"Agmarknet","crops":[]}
 ],"pending_markets":[
-{"id":"mehsana","apmc_gu":"મહેસાણા"},{"id":"deesa","apmc_gu":"ડીસા"},{"id":"palanpur","apmc_gu":"પાલનપુર"},{"id":"gondal","apmc_gu":"ગોંડલ"},{"id":"mahuva","apmc_gu":"મહુવા"},{"id":"bhuj","apmc_gu":"ભૂજ"},{"id":"ahmedabad","apmc_gu":"અમદાવાદ"},{"id":"anand","apmc_gu":"આણંદ"},{"id":"vadodara","apmc_gu":"વડોદરા"}]}
+{"id":"gondal","apmc_gu":"ગોંડલ"},{"id":"bhuj","apmc_gu":"ભૂજ"},{"id":"ahmedabad","apmc_gu":"અમદાવાદ"},{"id":"vadodara","apmc_gu":"વડોદરા"}]}
