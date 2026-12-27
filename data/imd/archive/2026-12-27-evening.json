@@ -1,0 +1,141 @@
+{
+  "analysis_based_on_ist": "08:30",
+  "caveats": [
+    "Bulletin prints Time of Issue: 1400 hours IST (MID-DAY); recorded here as 14:00 IST.",
+    "Fisherman warning for North Gujarat coast states no wind speed in this issue; dates 29 Dec-01 Jan are from the Fisherman warning summary.",
+    "No station-wise Gujarat max/min values in bulletin text.",
+    "Evening fetch 27 Dec 2026 failed: city.imd.gov.in bulletin timed out / empty reply; keeping 27 Dec 14:00 MID-DAY issue unchanged, marked stale."
+  ],
+  "fetched_at_ist": "2026-12-27T20:58:56+05:30",
+  "gujarat": {
+    "fisherman": "Arabian Sea: Along and off North Gujarat and Pakistan coasts adjoining northeast Arabian Sea during 29 Dec to 01 Jan.",
+    "rain": "No rainfall for Gujarat Region or Saurashtra & Kutch is mentioned in the West India summary for 27 Dec-2 Jan.",
+    "temperature": "No significant change in the minimum temperature likely over Gujarat State till 30 Dec and gradual rise by 2-4C thereafter.",
+    "temperature_gu": "30 ડિસેમ્બર સુધી ગુજરાતમાં લઘુતમ તાપમાનમાં ખાસ ફેરફાર નહીં થાય અને પછી ધીમે ધીમે 2–4° વધશે.",
+    "warnings": [
+      {
+        "area": [
+          "saurashtra_kutch"
+        ],
+        "date": "2026-12-27",
+        "spread": "isolated",
+        "type": "cold_wave",
+        "warning": "Cold Wave conditions very likely at isolated places over Saurashtra & Kutch"
+      },
+      {
+        "area": [
+          "saurashtra_kutch"
+        ],
+        "date": "2026-12-28",
+        "spread": "isolated",
+        "type": "cold_wave",
+        "warning": "Cold Wave conditions very likely at isolated places over Saurashtra & Kutch"
+      },
+      {
+        "area": [
+          "north_gujarat_coast"
+        ],
+        "date": "2026-12-29",
+        "type": "fishermen",
+        "warning": "Fisherman warning: Arabian Sea along and off North Gujarat and Pakistan coasts adjoining northeast Arabian Sea"
+      },
+      {
+        "area": [
+          "north_gujarat_coast"
+        ],
+        "date": "2026-12-30",
+        "type": "fishermen",
+        "warning": "Fisherman warning: Arabian Sea along and off North Gujarat and Pakistan coasts adjoining northeast Arabian Sea"
+      },
+      {
+        "area": [
+          "north_gujarat_coast"
+        ],
+        "date": "2026-12-31",
+        "type": "fishermen",
+        "warning": "Fisherman warning: Arabian Sea along and off North Gujarat and Pakistan coasts adjoining northeast Arabian Sea"
+      },
+      {
+        "area": [
+          "north_gujarat_coast"
+        ],
+        "date": "2027-01-01",
+        "type": "fishermen",
+        "warning": "Fisherman warning: Arabian Sea along and off North Gujarat and Pakistan coasts adjoining northeast Arabian Sea"
+      },
+      {
+        "date": "2027-01-02",
+        "warning": null
+      }
+    ]
+  },
+  "issue_date": "2026-12-27",
+  "issue_label": "MID-DAY",
+  "issue_time_ist": "14:00",
+  "schema": 1,
+  "source": "IMD All India Weather Forecast Bulletin",
+  "source_url": "https://city.imd.gov.in/mausam_admin/api/v1/latest/nwfc/aiwfb",
+  "status": "stale",
+  "systems": [
+    {
+      "detail": "As a cyclonic circulation lay over Pakistan & adjoining Afghanistan and extending between 3.1 & 5.8 km above mean sea level with the trough aloft in upper tropospheric westerlies with its axis at 7.6 km above mean sea level runs roughly between Long. 67E & Lat. 10N.",
+      "name": "Western Disturbance",
+      "name_gu": "પશ્ચિમી વિક્ષોભ",
+      "where_gu": "પાકિસ્તાન અને નજીકના અફઘાનિસ્તાન ઉપર"
+    },
+    {
+      "detail": "Over West Rajasthan and adjoining Pakistan lay over Punjab & adjoining Pakistan extending upto 1.5 km above mean sea level.",
+      "name": "Induced cyclonic circulation",
+      "name_gu": "પ્રેરિત ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "પંજાબ અને નજીકના પાકિસ્તાન ઉપર"
+    },
+    {
+      "detail": "From north Pakistan to Northeast Arabian Sea now seen between 1.5 & 5.8 km above mean sea level with the embedded induced cyclonic circulation over Punjab & adjoining Pakistan and the cyclonic circulation associated with the Western Disturbance.",
+      "name": "Trough",
+      "name_gu": "ટ્રફ (દબાણની ખાઈ)",
+      "where_gu": "ઉત્તર પાકિસ્તાનથી ઉત્તર-પૂર્વ અરબી સમુદ્ર સુધી"
+    },
+    {
+      "detail": "Lay over southwest Madhya Pradesh & neighbourhood at 0.9 km above mean sea level.",
+      "name": "Upper air cyclonic circulation",
+      "name_gu": "ઉપરી હવાનું ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "દક્ષિણ-પશ્ચિમ મધ્ય પ્રદેશ અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Lay over Madhya Maharashtra & neighbourhood at 0.9 km above mean sea level.",
+      "name": "Upper air cyclonic circulation",
+      "name_gu": "ઉપરી હવાનું ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "મધ્ય મહારાષ્ટ્ર અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Over northeast Bangladesh lay over east Bangladesh and extends upto 1.5 km above mean sea level.",
+      "name": "Upper air cyclonic circulation",
+      "name_gu": "ઉપરી હવાનું ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "પૂર્વ બાંગ્લાદેશ ઉપર"
+    },
+    {
+      "detail": "Over central Assam at 3.1 km above mean sea level persists.",
+      "name": "Upper air cyclonic circulation",
+      "name_gu": "ઉપરી હવાનું ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "મધ્ય આસામ ઉપર"
+    },
+    {
+      "detail": "Now runs from the Southeast Arabian Sea off Keralam coast to East central Arabian Sea off south Maharashtra Coast at 0.9 km above mean sea level.",
+      "name": "Trough in easterlies",
+      "name_gu": "પૂર્વીય પવનો માં ટ્રફ",
+      "where_gu": "કેરલમ કિનારા પાસે દક્ષિણ-પૂર્વ અરબી સમુદ્રથી દક્ષિણ મહારાષ્ટ્ર કિનારા પાસે પૂર્વ-મધ્ય અરબી સમુદ્ર સુધી"
+    },
+    {
+      "detail": "Over East Equatorial Indian Ocean and adjoining Southeast & southwest Bay of Bengal at 3.1 km above mean sea level persists.",
+      "name": "Cyclonic circulation",
+      "name_gu": "ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "પૂર્વ વિષુવવૃત્તીય હિંદ મહાસાગર અને નજીકના દક્ષિણ-પૂર્વ તથા દક્ષિણ-પશ્ચિમ બંગાળની ખાડી ઉપર"
+    },
+    {
+      "detail": "Over Southeast Arabian Sea and adjoining Keralam at 0.9 km above mean sea level has become less marked.",
+      "name": "Upper air cyclonic circulation",
+      "name_gu": "ઉપરી હવાનું ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "દક્ષિણ-પૂર્વ અરબી સમુદ્ર અને નજીકના કેરલમ ઉપર"
+    }
+  ]
+}

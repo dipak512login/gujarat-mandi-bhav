@@ -3,9 +3,10 @@
   "caveats": [
     "Bulletin prints Time of Issue: 1400 hours IST (MID-DAY); recorded here as 14:00 IST.",
     "Fisherman warning for North Gujarat coast states no wind speed in this issue; dates 29 Dec-01 Jan are from the Fisherman warning summary.",
-    "No station-wise Gujarat max/min values in bulletin text."
+    "No station-wise Gujarat max/min values in bulletin text.",
+    "Evening fetch 27 Dec 2026 failed: city.imd.gov.in bulletin timed out / empty reply; keeping 27 Dec 14:00 MID-DAY issue unchanged, marked stale."
   ],
-  "fetched_at_ist": "2026-12-27T14:52:59+05:30",
+  "fetched_at_ist": "2026-12-27T20:58:56+05:30",
   "gujarat": {
     "fisherman": "Arabian Sea: Along and off North Gujarat and Pakistan coasts adjoining northeast Arabian Sea during 29 Dec to 01 Jan.",
     "rain": "No rainfall for Gujarat Region or Saurashtra & Kutch is mentioned in the West India summary for 27 Dec-2 Jan.",
@@ -74,7 +75,7 @@
   "schema": 1,
   "source": "IMD All India Weather Forecast Bulletin",
   "source_url": "https://city.imd.gov.in/mausam_admin/api/v1/latest/nwfc/aiwfb",
-  "status": "current",
+  "status": "stale",
   "systems": [
     {
       "detail": "As a cyclonic circulation lay over Pakistan & adjoining Afghanistan and extending between 3.1 & 5.8 km above mean sea level with the trough aloft in upper tropospheric westerlies with its axis at 7.6 km above mean sea level runs roughly between Long. 67E & Lat. 10N.",
