@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at_ist": "2026-12-26 21:21",
+  "updated_at_ist": "2026-12-27 09:02",
   "unit": "20kg",
   "unit_gu": "20 કિલો",
-  "note_gu": "સાંજે આજના બંધ ભાવ છે. જ્યાં આજનો અહેવાલ નથી ત્યાં છેલ્લો ઉપલબ્ધ અહેવાલ તેની સાચી તારીખ સાથે આપ્યો છે. દરેક ભાવ સાથે APMC, તારીખ અને સ્ત્રોત જુઓ.",
+  "note_gu": "રવિવાર સવારે 27 ડિસેમ્બરનો નવો અહેવાલ હજુ આવ્યો નથી; મોટા ભાગના યાર્ડમાં 26 ડિસેમ્બરના બંધ ભાવ છે. જ્યાં 26 ડિસેમ્બરનો અહેવાલ નથી ત્યાં છેલ્લો ઉપલબ્ધ અહેવાલ તેની સાચી તારીખ સાથે આપ્યો છે. દરેક યાર્ડે નોંધેલા બધા પાક આપ્યા છે. દરેક ભાવ સાથે APMC, તારીખ અને સ્ત્રોત જુઓ.",
   "markets": [
     {
       "id": "unjha",
@@ -17,20 +17,6 @@
       "source": "agmarknet",
       "source_gu": "Agmarknet",
       "crops": [
-        {
-          "id": "cumin",
-          "crop_gu": "જીરું",
-          "min_20kg": 4060,
-          "modal_20kg": 4870,
-          "max_20kg": 5050
-        },
-        {
-          "id": "sesame",
-          "crop_gu": "તલ",
-          "min_20kg": 2785,
-          "modal_20kg": 2785,
-          "max_20kg": 2785
-        },
         {
           "id": "fennel",
           "crop_gu": "વરિયાળી",
@@ -46,11 +32,35 @@
           "max_20kg": 3850
         },
         {
+          "id": "dill-seed",
+          "crop_gu": "સુવા",
+          "variety": "Suva (Dill Seed)",
+          "min_20kg": 1750,
+          "modal_20kg": 2100,
+          "max_20kg": 2198
+        },
+        {
+          "id": "sesame",
+          "crop_gu": "તલ",
+          "variety": "White",
+          "min_20kg": 2785,
+          "modal_20kg": 2785,
+          "max_20kg": 2785
+        },
+        {
           "id": "isabgol",
           "crop_gu": "ઈસબગુલ",
+          "variety": "Isabgul (Psyllium)",
           "min_20kg": 2460,
           "modal_20kg": 3280,
           "max_20kg": 3755
+        },
+        {
+          "id": "cumin",
+          "crop_gu": "જીરું",
+          "min_20kg": 4060,
+          "modal_20kg": 4870,
+          "max_20kg": 5050
         }
       ]
     },
@@ -67,25 +77,34 @@
       "source_gu": "Agmarknet",
       "crops": [
         {
-          "id": "castor",
-          "crop_gu": "એરંડા",
-          "min_20kg": 1521,
-          "modal_20kg": 1530,
-          "max_20kg": 1542
+          "id": "bajra",
+          "crop_gu": "બાજરી",
+          "variety": "Local",
+          "min_20kg": 500,
+          "modal_20kg": 500,
+          "max_20kg": 500
         },
         {
           "id": "wheat",
           "crop_gu": "ઘઉં",
+          "variety": "Local",
           "min_20kg": 550,
           "modal_20kg": 600,
           "max_20kg": 615
         },
         {
-          "id": "bajra",
-          "crop_gu": "બાજરી",
-          "min_20kg": 500,
-          "modal_20kg": 500,
-          "max_20kg": 500
+          "id": "mustard",
+          "crop_gu": "રાઈ",
+          "min_20kg": 1580,
+          "modal_20kg": 1580,
+          "max_20kg": 1580
+        },
+        {
+          "id": "castor",
+          "crop_gu": "એરંડા",
+          "min_20kg": 1521,
+          "modal_20kg": 1530,
+          "max_20kg": 1542
         }
       ]
     },
@@ -109,18 +128,18 @@
           "max_20kg": 1972
         },
         {
-          "id": "wheat",
-          "crop_gu": "ઘઉં",
-          "min_20kg": 520,
-          "modal_20kg": 582,
-          "max_20kg": 644
-        },
-        {
           "id": "bajra",
           "crop_gu": "બાજરી",
           "min_20kg": 463,
           "modal_20kg": 507,
           "max_20kg": 551
+        },
+        {
+          "id": "wheat",
+          "crop_gu": "ઘઉં",
+          "min_20kg": 520,
+          "modal_20kg": 582,
+          "max_20kg": 644
         }
       ]
     },
@@ -137,6 +156,13 @@
       "source_gu": "Agmarknet",
       "crops": [
         {
+          "id": "castor",
+          "crop_gu": "એરંડા",
+          "min_20kg": 1500,
+          "modal_20kg": 1535,
+          "max_20kg": 1541
+        },
+        {
           "id": "groundnut",
           "crop_gu": "મગફળી",
           "min_20kg": 1151,
@@ -144,11 +170,33 @@
           "max_20kg": 1851
         },
         {
-          "id": "castor",
-          "crop_gu": "એરંડા",
-          "min_20kg": 1500,
-          "modal_20kg": 1535,
-          "max_20kg": 1541
+          "id": "guar-seed",
+          "crop_gu": "ગુવાર",
+          "min_20kg": 1390,
+          "modal_20kg": 1485,
+          "max_20kg": 1501
+        },
+        {
+          "id": "jowar",
+          "crop_gu": "જુવાર",
+          "min_20kg": 1184,
+          "modal_20kg": 1184,
+          "max_20kg": 1184
+        },
+        {
+          "id": "wheat",
+          "crop_gu": "ઘઉં",
+          "min_20kg": 577,
+          "modal_20kg": 600,
+          "max_20kg": 616
+        },
+        {
+          "id": "sesame",
+          "crop_gu": "તલ",
+          "variety": "White",
+          "min_20kg": 2800,
+          "modal_20kg": 2800,
+          "max_20kg": 2800
         },
         {
           "id": "mustard",
@@ -158,18 +206,11 @@
           "max_20kg": 1611
         },
         {
-          "id": "sesame",
-          "crop_gu": "તલ",
-          "min_20kg": 2800,
-          "modal_20kg": 2800,
-          "max_20kg": 2800
-        },
-        {
-          "id": "wheat",
-          "crop_gu": "ઘઉં",
-          "min_20kg": 577,
-          "modal_20kg": 600,
-          "max_20kg": 616
+          "id": "rajgir",
+          "crop_gu": "રાજગરો",
+          "min_20kg": 1900,
+          "modal_20kg": 1975,
+          "max_20kg": 2011
         }
       ]
     },
@@ -186,18 +227,43 @@
       "source_gu": "Agmarknet",
       "crops": [
         {
-          "id": "groundnut",
-          "crop_gu": "મગફળી",
-          "min_20kg": 1625,
-          "modal_20kg": 1625,
-          "max_20kg": 1625
-        },
-        {
           "id": "castor",
           "crop_gu": "એરંડા",
-          "min_20kg": 1515,
-          "modal_20kg": 1515,
-          "max_20kg": 1515
+          "min_20kg": 1516,
+          "modal_20kg": 1516,
+          "max_20kg": 1516
+        },
+        {
+          "id": "green-gram",
+          "crop_gu": "મગ",
+          "variety": "Local",
+          "min_20kg": 1425,
+          "modal_20kg": 1425,
+          "max_20kg": 1425
+        },
+        {
+          "id": "wheat",
+          "crop_gu": "ઘઉં",
+          "variety": "Deshi",
+          "min_20kg": 590,
+          "modal_20kg": 590,
+          "max_20kg": 590
+        },
+        {
+          "id": "jowar",
+          "crop_gu": "જુવાર",
+          "variety": "Jowar (Yellow)",
+          "min_20kg": 1229,
+          "modal_20kg": 1229,
+          "max_20kg": 1229
+        },
+        {
+          "id": "maize",
+          "crop_gu": "મકાઈ",
+          "variety": "Deshi Red",
+          "min_20kg": 575,
+          "modal_20kg": 575,
+          "max_20kg": 575
         },
         {
           "id": "guar-seed",
@@ -207,18 +273,19 @@
           "max_20kg": 1423
         },
         {
-          "id": "wheat",
-          "crop_gu": "ઘઉં",
-          "min_20kg": 590,
-          "modal_20kg": 590,
-          "max_20kg": 590
-        },
-        {
           "id": "bajra",
           "crop_gu": "બાજરી",
+          "variety": "Deshi",
           "min_20kg": 537,
           "modal_20kg": 537,
           "max_20kg": 537
+        },
+        {
+          "id": "groundnut-seed",
+          "crop_gu": "મગફળીના દાણા",
+          "min_20kg": 1625,
+          "modal_20kg": 1625,
+          "max_20kg": 1625
         }
       ]
     },
@@ -235,18 +302,127 @@
       "source_gu": "Agmarknet",
       "crops": [
         {
+          "id": "dry-chilli",
+          "crop_gu": "સૂકા મરચા",
+          "min_20kg": 3250,
+          "modal_20kg": 4500,
+          "max_20kg": 5500
+        },
+        {
+          "id": "cumin",
+          "crop_gu": "જીરું",
+          "min_20kg": 4375,
+          "modal_20kg": 4711,
+          "max_20kg": 4853
+        },
+        {
+          "id": "sesame",
+          "crop_gu": "તલ",
+          "variety": "White",
+          "min_20kg": 2440,
+          "modal_20kg": 2840,
+          "max_20kg": 3100
+        },
+        {
+          "id": "coriander-seed-a-1-green",
+          "crop_gu": "ધાણા",
+          "variety": "A-1, Green",
+          "min_20kg": 2000,
+          "modal_20kg": 2300,
+          "max_20kg": 2426
+        },
+        {
+          "id": "coriander-seed-coriander-seed",
+          "crop_gu": "ધાણા",
+          "variety": "Coriander Seed",
+          "min_20kg": 1775,
+          "modal_20kg": 2100,
+          "max_20kg": 2250
+        },
+        {
+          "id": "bengal-gram-white-whole",
+          "crop_gu": "ચણા",
+          "variety": "White (whole)",
+          "min_20kg": 1250,
+          "modal_20kg": 1820,
+          "max_20kg": 2160
+        },
+        {
+          "id": "red-gram",
+          "crop_gu": "તુવેર",
+          "variety": "Arhar (Whole)",
+          "min_20kg": 1234,
+          "modal_20kg": 1750,
+          "max_20kg": 2070
+        },
+        {
+          "id": "garlic",
+          "crop_gu": "લસણ",
+          "min_20kg": 1045,
+          "modal_20kg": 1500,
+          "max_20kg": 2050
+        },
+        {
           "id": "cotton",
           "crop_gu": "કપાસ",
+          "variety": "Narma BT Cotton",
           "min_20kg": 1840,
           "modal_20kg": 1925,
           "max_20kg": 2021
         },
         {
-          "id": "groundnut",
+          "id": "groundnut-seed",
+          "crop_gu": "મગફળીના દાણા",
+          "min_20kg": 1680,
+          "modal_20kg": 1750,
+          "max_20kg": 1900
+        },
+        {
+          "id": "black-gram",
+          "crop_gu": "અડદ",
+          "variety": "Black Gram (Whole)",
+          "min_20kg": 1580,
+          "modal_20kg": 1710,
+          "max_20kg": 1848
+        },
+        {
+          "id": "green-gram",
+          "crop_gu": "મગ",
+          "variety": "Green (Whole)",
+          "min_20kg": 1325,
+          "modal_20kg": 1705,
+          "max_20kg": 1845
+        },
+        {
+          "id": "fenugreek-seed",
+          "crop_gu": "મેથી",
+          "variety": "Methiseeds",
+          "min_20kg": 1260,
+          "modal_20kg": 1500,
+          "max_20kg": 1770
+        },
+        {
+          "id": "mustard",
+          "crop_gu": "રાઈ",
+          "min_20kg": 1022,
+          "modal_20kg": 1500,
+          "max_20kg": 1640
+        },
+        {
+          "id": "groundnut-bold",
           "crop_gu": "મગફળી",
-          "min_20kg": 1215,
-          "modal_20kg": 1525,
+          "variety": "Bold",
+          "min_20kg": 1225,
+          "modal_20kg": 1530,
           "max_20kg": 1615
+        },
+        {
+          "id": "groundnut-g20",
+          "crop_gu": "મગફળી",
+          "variety": "G20",
+          "min_20kg": 1215,
+          "modal_20kg": 1520,
+          "max_20kg": 1569
         },
         {
           "id": "castor",
@@ -256,11 +432,52 @@
           "max_20kg": 1506
         },
         {
-          "id": "wheat",
+          "id": "soybean",
+          "crop_gu": "સોયાબીન",
+          "variety": "Soyabeen",
+          "min_20kg": 1380,
+          "modal_20kg": 1450,
+          "max_20kg": 1474
+        },
+        {
+          "id": "bengal-gram-desi-whole",
+          "crop_gu": "ચણા",
+          "variety": "Desi (Whole)",
+          "min_20kg": 1200,
+          "modal_20kg": 1455,
+          "max_20kg": 1470
+        },
+        {
+          "id": "jowar",
+          "crop_gu": "જુવાર",
+          "variety": "Jowar ( White)",
+          "min_20kg": 1150,
+          "modal_20kg": 1190,
+          "max_20kg": 1250
+        },
+        {
+          "id": "wheat-sharbati",
           "crop_gu": "ઘઉં",
-          "min_20kg": 555,
-          "modal_20kg": 615,
+          "variety": "Sharbati",
+          "min_20kg": 560,
+          "modal_20kg": 625,
           "max_20kg": 731
+        },
+        {
+          "id": "wheat-lokwan",
+          "crop_gu": "ઘઉં",
+          "variety": "Lokwan",
+          "min_20kg": 555,
+          "modal_20kg": 605,
+          "max_20kg": 649
+        },
+        {
+          "id": "bajra",
+          "crop_gu": "બાજરી",
+          "variety": "Deshi",
+          "min_20kg": 450,
+          "modal_20kg": 452,
+          "max_20kg": 455
         }
       ]
     },
@@ -271,24 +488,112 @@
       "district_gu": "રાજકોટ",
       "region_id": "saurashtra-kutch",
       "region_gu": "સૌરાષ્ટ્ર અને કચ્છ",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "status": "latest-available",
       "source": "agmarknet",
       "source_gu": "Agmarknet",
       "crops": [
         {
-          "id": "black-gram",
-          "crop_gu": "અડદ",
+          "id": "cumin",
+          "crop_gu": "જીરું",
+          "min_20kg": 2451,
+          "modal_20kg": 4711,
+          "max_20kg": 4911
+        },
+        {
+          "id": "cotton",
+          "crop_gu": "કપાસ",
+          "variety": "H.B (Unginned)",
+          "min_20kg": 1801,
+          "modal_20kg": 1951,
+          "max_20kg": 2001
+        },
+        {
+          "id": "red-gram",
+          "crop_gu": "તુવેર",
+          "variety": "Arhar (Whole)",
+          "min_20kg": 901,
+          "modal_20kg": 1851,
+          "max_20kg": 1981
+        },
+        {
+          "id": "green-gram",
+          "crop_gu": "મગ",
+          "variety": "Green (Whole)",
           "min_20kg": 1000,
-          "modal_20kg": 1741,
-          "max_20kg": 1851
+          "modal_20kg": 1611,
+          "max_20kg": 1781
         },
         {
           "id": "soybean",
           "crop_gu": "સોયાબીન",
+          "variety": "Soyabeen",
+          "min_20kg": 1000,
+          "modal_20kg": 1441,
+          "max_20kg": 1591
+        },
+        {
+          "id": "groundnut",
+          "crop_gu": "મગફળી",
+          "variety": "Bold",
+          "min_20kg": 1001,
+          "modal_20kg": 1426,
+          "max_20kg": 1591
+        },
+        {
+          "id": "white-peas",
+          "crop_gu": "સફેદ વટાણા",
           "min_20kg": 1000,
           "modal_20kg": 1431,
-          "max_20kg": 1451
+          "max_20kg": 1571
+        },
+        {
+          "id": "bengal-gram",
+          "crop_gu": "ચણા",
+          "variety": "Desi (Whole)",
+          "min_20kg": 1051,
+          "modal_20kg": 1446,
+          "max_20kg": 1486
+        },
+        {
+          "id": "fenugreek-seed",
+          "crop_gu": "મેથી",
+          "variety": "Methiseeds",
+          "min_20kg": 1200,
+          "modal_20kg": 1251,
+          "max_20kg": 1351
+        },
+        {
+          "id": "jowar",
+          "crop_gu": "જુવાર",
+          "variety": "Jowar ( White)",
+          "min_20kg": 621,
+          "modal_20kg": 1171,
+          "max_20kg": 1171
+        },
+        {
+          "id": "wheat-sechor-no-1",
+          "crop_gu": "ઘઉં",
+          "variety": "Sechor No. 1",
+          "min_20kg": 550,
+          "modal_20kg": 622,
+          "max_20kg": 708
+        },
+        {
+          "id": "wheat-lok-1",
+          "crop_gu": "ઘઉં",
+          "variety": "Lok-1",
+          "min_20kg": 532,
+          "modal_20kg": 610,
+          "max_20kg": 652
+        },
+        {
+          "id": "bajra",
+          "crop_gu": "બાજરી",
+          "variety": "Hybrid",
+          "min_20kg": 471,
+          "modal_20kg": 501,
+          "max_20kg": 501
         }
       ]
     },
@@ -305,11 +610,78 @@
       "source_gu": "Agmarknet",
       "crops": [
         {
+          "id": "red-chilli",
+          "crop_gu": "લાલ મરચા",
+          "variety": "Red",
+          "min_20kg": 1800,
+          "modal_20kg": 3980,
+          "max_20kg": 5110
+        },
+        {
+          "id": "cumin",
+          "crop_gu": "જીરું",
+          "min_20kg": 4500,
+          "modal_20kg": 4625,
+          "max_20kg": 4625
+        },
+        {
+          "id": "sesame-black",
+          "crop_gu": "તલ",
+          "variety": "Black",
+          "min_20kg": 2350,
+          "modal_20kg": 3400,
+          "max_20kg": 3675
+        },
+        {
+          "id": "sesame-white",
+          "crop_gu": "તલ",
+          "variety": "White",
+          "min_20kg": 2150,
+          "modal_20kg": 3000,
+          "max_20kg": 3205
+        },
+        {
+          "id": "sesame-red",
+          "crop_gu": "તલ",
+          "variety": "Red",
+          "min_20kg": 2860,
+          "modal_20kg": 2860,
+          "max_20kg": 2860
+        },
+        {
           "id": "cotton",
           "crop_gu": "કપાસ",
           "min_20kg": 1250,
           "modal_20kg": 1950,
           "max_20kg": 1990
+        },
+        {
+          "id": "groundnut-split",
+          "crop_gu": "મગફળી (ફાડા)",
+          "min_20kg": 1400,
+          "modal_20kg": 1840,
+          "max_20kg": 1915
+        },
+        {
+          "id": "red-gram",
+          "crop_gu": "તુવેર",
+          "min_20kg": 655,
+          "modal_20kg": 1300,
+          "max_20kg": 1880
+        },
+        {
+          "id": "green-gram",
+          "crop_gu": "મગ",
+          "min_20kg": 1780,
+          "modal_20kg": 1780,
+          "max_20kg": 1780
+        },
+        {
+          "id": "black-gram",
+          "crop_gu": "અડદ",
+          "min_20kg": 705,
+          "modal_20kg": 1490,
+          "max_20kg": 1725
         },
         {
           "id": "groundnut",
@@ -326,11 +698,64 @@
           "max_20kg": 1510
         },
         {
-          "id": "wheat",
+          "id": "soybean",
+          "crop_gu": "સોયાબીન",
+          "variety": "Soyabeen",
+          "min_20kg": 1255,
+          "modal_20kg": 1430,
+          "max_20kg": 1460
+        },
+        {
+          "id": "bengal-gram",
+          "crop_gu": "ચણા",
+          "min_20kg": 1000,
+          "modal_20kg": 1450,
+          "max_20kg": 1460
+        },
+        {
+          "id": "fenugreek-seed",
+          "crop_gu": "મેથી",
+          "variety": "Methiseeds",
+          "min_20kg": 1000,
+          "modal_20kg": 1325,
+          "max_20kg": 1450
+        },
+        {
+          "id": "other-pulses",
+          "crop_gu": "અન્ય કઠોળ",
+          "min_20kg": 1370,
+          "modal_20kg": 1380,
+          "max_20kg": 1380
+        },
+        {
+          "id": "jowar",
+          "crop_gu": "જુવાર",
+          "min_20kg": 1170,
+          "modal_20kg": 1200,
+          "max_20kg": 1200
+        },
+        {
+          "id": "wheat-rajasthan-tukdi",
           "crop_gu": "ઘઉં",
+          "variety": "Rajasthan Tukdi",
+          "min_20kg": 515,
+          "modal_20kg": 600,
+          "max_20kg": 645
+        },
+        {
+          "id": "wheat-lokwan",
+          "crop_gu": "ઘઉં",
+          "variety": "Lokwan",
           "min_20kg": 560,
           "modal_20kg": 595,
           "max_20kg": 645
+        },
+        {
+          "id": "bajra",
+          "crop_gu": "બાજરી",
+          "min_20kg": 430,
+          "modal_20kg": 525,
+          "max_20kg": 525
         }
       ]
     },
@@ -347,32 +772,107 @@
       "source_gu": "Agmarknet",
       "crops": [
         {
+          "id": "sesame",
+          "crop_gu": "તલ",
+          "variety": "White",
+          "min_20kg": 2704,
+          "modal_20kg": 2753,
+          "max_20kg": 2801
+        },
+        {
+          "id": "green-gram",
+          "crop_gu": "મગ",
+          "variety": "Hybrid",
+          "min_20kg": 1078,
+          "modal_20kg": 1914,
+          "max_20kg": 2750
+        },
+        {
           "id": "cotton",
           "crop_gu": "કપાસ",
+          "variety": "Shanker 6 (B) 30mm FIne",
           "min_20kg": 1848,
           "modal_20kg": 1903,
           "max_20kg": 1958
         },
         {
-          "id": "groundnut",
+          "id": "black-gram",
+          "crop_gu": "અડદ",
+          "variety": "Desi",
+          "min_20kg": 985,
+          "modal_20kg": 1418,
+          "max_20kg": 1850
+        },
+        {
+          "id": "red-gram",
+          "crop_gu": "તુવેર",
+          "variety": "Desi(Whole)",
+          "min_20kg": 1000,
+          "modal_20kg": 1363,
+          "max_20kg": 1725
+        },
+        {
+          "id": "groundnut-g20",
           "crop_gu": "મગફળી",
+          "variety": "G20",
+          "min_20kg": 1430,
+          "modal_20kg": 1487,
+          "max_20kg": 1544
+        },
+        {
+          "id": "groundnut-bold",
+          "crop_gu": "મગફળી",
+          "variety": "Bold",
           "min_20kg": 1190,
           "modal_20kg": 1314,
           "max_20kg": 1437
         },
         {
+          "id": "jowar",
+          "crop_gu": "જુવાર",
+          "variety": "Local",
+          "min_20kg": 360,
+          "modal_20kg": 855,
+          "max_20kg": 1350
+        },
+        {
+          "id": "bengal-gram",
+          "crop_gu": "ચણા",
+          "min_20kg": 801,
+          "modal_20kg": 801,
+          "max_20kg": 801
+        },
+        {
           "id": "wheat",
           "crop_gu": "ઘઉં",
+          "variety": "Kalyan",
           "min_20kg": 547,
           "modal_20kg": 619,
           "max_20kg": 691
         },
         {
-          "id": "onion",
+          "id": "onion-white",
           "crop_gu": "ડુંગળી",
+          "variety": "White",
           "min_20kg": 241,
           "modal_20kg": 432,
           "max_20kg": 622
+        },
+        {
+          "id": "bajra",
+          "crop_gu": "બાજરી",
+          "variety": "Hybrid",
+          "min_20kg": 450,
+          "modal_20kg": 533,
+          "max_20kg": 616
+        },
+        {
+          "id": "onion-red",
+          "crop_gu": "ડુંગળી",
+          "variety": "Red",
+          "min_20kg": 150,
+          "modal_20kg": 256,
+          "max_20kg": 362
         }
       ]
     },
@@ -398,6 +898,7 @@
         {
           "id": "potato",
           "crop_gu": "બટાકા",
+          "variety": "Desi",
           "min_20kg": 160,
           "modal_20kg": 240,
           "max_20kg": 320
@@ -438,6 +939,20 @@
       "source_gu": "Agmarknet",
       "crops": [
         {
+          "id": "peas",
+          "crop_gu": "વટાણા",
+          "min_20kg": 400,
+          "modal_20kg": 500,
+          "max_20kg": 600
+        },
+        {
+          "id": "raw-turmeric",
+          "crop_gu": "કાચી હળદર",
+          "min_20kg": 400,
+          "modal_20kg": 460,
+          "max_20kg": 500
+        },
+        {
           "id": "carrot",
           "crop_gu": "ગાજર",
           "min_20kg": 360,
@@ -445,11 +960,39 @@
           "max_20kg": 440
         },
         {
-          "id": "peas",
-          "crop_gu": "વટાણા",
-          "min_20kg": 400,
-          "modal_20kg": 500,
+          "id": "green-onion",
+          "crop_gu": "લીલી ડુંગળી",
+          "min_20kg": 550,
+          "modal_20kg": 585,
           "max_20kg": 600
+        },
+        {
+          "id": "pigeon-pea-pods",
+          "crop_gu": "તુવેરની શીંગો",
+          "min_20kg": 500,
+          "modal_20kg": 540,
+          "max_20kg": 560
+        },
+        {
+          "id": "mango",
+          "crop_gu": "કેરી",
+          "min_20kg": 500,
+          "modal_20kg": 660,
+          "max_20kg": 800
+        },
+        {
+          "id": "sweet-potato",
+          "crop_gu": "શક્કરિયાં",
+          "min_20kg": 500,
+          "modal_20kg": 540,
+          "max_20kg": 560
+        },
+        {
+          "id": "indian-beans",
+          "crop_gu": "વાલ",
+          "min_20kg": 400,
+          "modal_20kg": 460,
+          "max_20kg": 500
         },
         {
           "id": "pumpkin",
@@ -466,11 +1009,11 @@
           "max_20kg": 440
         },
         {
-          "id": "sweet-potato",
-          "crop_gu": "શક્કરિયાં",
-          "min_20kg": 500,
-          "modal_20kg": 540,
-          "max_20kg": 560
+          "id": "yam",
+          "crop_gu": "રતાળુ",
+          "min_20kg": 800,
+          "modal_20kg": 860,
+          "max_20kg": 900
         }
       ]
     },
@@ -487,18 +1030,19 @@
       "source_gu": "Agmarknet",
       "crops": [
         {
-          "id": "onion",
-          "crop_gu": "ડુંગળી",
-          "min_20kg": 300,
-          "modal_20kg": 400,
-          "max_20kg": 500
+          "id": "cauliflower",
+          "crop_gu": "ફુલેવર",
+          "min_20kg": 200,
+          "modal_20kg": 250,
+          "max_20kg": 300
         },
         {
-          "id": "potato",
-          "crop_gu": "બટાકા",
-          "min_20kg": 140,
-          "modal_20kg": 150,
-          "max_20kg": 160
+          "id": "okra",
+          "crop_gu": "ભીંડા",
+          "variety": "Bhindi",
+          "min_20kg": 500,
+          "modal_20kg": 550,
+          "max_20kg": 600
         },
         {
           "id": "tomato",
@@ -508,6 +1052,56 @@
           "max_20kg": 200
         },
         {
+          "id": "carrot",
+          "crop_gu": "ગાજર",
+          "min_20kg": 300,
+          "modal_20kg": 350,
+          "max_20kg": 400
+        },
+        {
+          "id": "bottle-gourd",
+          "crop_gu": "દૂધી",
+          "min_20kg": 400,
+          "modal_20kg": 450,
+          "max_20kg": 500
+        },
+        {
+          "id": "green-chilli",
+          "crop_gu": "લીલા મરચા",
+          "variety": "Green Chilly",
+          "min_20kg": 500,
+          "modal_20kg": 550,
+          "max_20kg": 600
+        },
+        {
+          "id": "lemon",
+          "crop_gu": "લીંબુ",
+          "min_20kg": 500,
+          "modal_20kg": 600,
+          "max_20kg": 700
+        },
+        {
+          "id": "potato",
+          "crop_gu": "બટાકા",
+          "min_20kg": 140,
+          "modal_20kg": 150,
+          "max_20kg": 160
+        },
+        {
+          "id": "cabbage",
+          "crop_gu": "કોબી",
+          "min_20kg": 80,
+          "modal_20kg": 100,
+          "max_20kg": 120
+        },
+        {
+          "id": "bitter-gourd",
+          "crop_gu": "કારેલા",
+          "min_20kg": 400,
+          "modal_20kg": 450,
+          "max_20kg": 500
+        },
+        {
           "id": "brinjal",
           "crop_gu": "રીંગણ",
           "min_20kg": 200,
@@ -515,11 +1109,19 @@
           "max_20kg": 300
         },
         {
-          "id": "green-chilli",
-          "crop_gu": "લીલા મરચા",
-          "min_20kg": 500,
-          "modal_20kg": 550,
-          "max_20kg": 600
+          "id": "green-ginger",
+          "crop_gu": "લીલું આદુ",
+          "variety": "Green Ginger",
+          "min_20kg": 600,
+          "modal_20kg": 650,
+          "max_20kg": 700
+        },
+        {
+          "id": "onion",
+          "crop_gu": "ડુંગળી",
+          "min_20kg": 300,
+          "modal_20kg": 400,
+          "max_20kg": 500
         }
       ]
     },
@@ -536,6 +1138,42 @@
       "source_gu": "Agmarknet",
       "crops": [
         {
+          "id": "green-banana",
+          "crop_gu": "કાચા કેળા",
+          "min_20kg": 140,
+          "modal_20kg": 240,
+          "max_20kg": 340
+        },
+        {
+          "id": "beetroot",
+          "crop_gu": "બીટ",
+          "min_20kg": 300,
+          "modal_20kg": 380,
+          "max_20kg": 460
+        },
+        {
+          "id": "okra",
+          "crop_gu": "ભીંડા",
+          "variety": "Bhindi",
+          "min_20kg": 400,
+          "modal_20kg": 800,
+          "max_20kg": 1200
+        },
+        {
+          "id": "bitter-gourd",
+          "crop_gu": "કારેલા",
+          "min_20kg": 300,
+          "modal_20kg": 600,
+          "max_20kg": 900
+        },
+        {
+          "id": "bottle-gourd",
+          "crop_gu": "દૂધી",
+          "min_20kg": 200,
+          "modal_20kg": 450,
+          "max_20kg": 700
+        },
+        {
           "id": "brinjal",
           "crop_gu": "રીંગણ",
           "min_20kg": 300,
@@ -543,11 +1181,119 @@
           "max_20kg": 700
         },
         {
+          "id": "cabbage",
+          "crop_gu": "કોબી",
+          "min_20kg": 80,
+          "modal_20kg": 190,
+          "max_20kg": 300
+        },
+        {
+          "id": "capsicum",
+          "crop_gu": "કેપ્સિકમ મરચા",
+          "min_20kg": 400,
+          "modal_20kg": 525,
+          "max_20kg": 650
+        },
+        {
+          "id": "carrot",
+          "crop_gu": "ગાજર",
+          "min_20kg": 200,
+          "modal_20kg": 330,
+          "max_20kg": 460
+        },
+        {
+          "id": "cauliflower",
+          "crop_gu": "ફુલેવર",
+          "min_20kg": 120,
+          "modal_20kg": 310,
+          "max_20kg": 500
+        },
+        {
+          "id": "cluster-bean",
+          "crop_gu": "ગુવારફળી",
+          "min_20kg": 500,
+          "modal_20kg": 1050,
+          "max_20kg": 1600
+        },
+        {
+          "id": "cowpea",
+          "crop_gu": "ચોળા",
+          "variety": "Cowpea (Veg)",
+          "min_20kg": 500,
+          "modal_20kg": 1100,
+          "max_20kg": 1700
+        },
+        {
+          "id": "cucumber",
+          "crop_gu": "કાકડી",
+          "variety": "Cucumbar",
+          "min_20kg": 200,
+          "modal_20kg": 400,
+          "max_20kg": 600
+        },
+        {
+          "id": "drumstick",
+          "crop_gu": "સરગવો",
+          "min_20kg": 300,
+          "modal_20kg": 690,
+          "max_20kg": 1150
+        },
+        {
+          "id": "elephant-yam",
+          "crop_gu": "સૂરણ",
+          "min_20kg": 400,
+          "modal_20kg": 470,
+          "max_20kg": 540
+        },
+        {
+          "id": "french-beans",
+          "crop_gu": "ફણસી",
+          "min_20kg": 600,
+          "modal_20kg": 850,
+          "max_20kg": 1100
+        },
+        {
+          "id": "green-ginger",
+          "crop_gu": "લીલું આદુ",
+          "variety": "Green Ginger",
+          "min_20kg": 400,
+          "modal_20kg": 680,
+          "max_20kg": 960
+        },
+        {
           "id": "green-chilli",
           "crop_gu": "લીલા મરચા",
           "min_20kg": 400,
           "modal_20kg": 530,
           "max_20kg": 660
+        },
+        {
+          "id": "indian-beans",
+          "crop_gu": "વાલ",
+          "min_20kg": 300,
+          "modal_20kg": 450,
+          "max_20kg": 600
+        },
+        {
+          "id": "lemon",
+          "crop_gu": "લીંબુ",
+          "min_20kg": 300,
+          "modal_20kg": 720,
+          "max_20kg": 1140
+        },
+        {
+          "id": "little-gourd",
+          "crop_gu": "ટીંડોળા",
+          "min_20kg": 400,
+          "modal_20kg": 1050,
+          "max_20kg": 1700
+        },
+        {
+          "id": "mango",
+          "crop_gu": "કેરી",
+          "min_20kg": 1500,
+          "modal_20kg": 2000,
+          "max_20kg": 2500
         }
       ]
     },
@@ -564,11 +1310,163 @@
       "source_gu": "Agmarknet",
       "crops": [
         {
+          "id": "banana",
+          "crop_gu": "કેળા",
+          "variety": "Banana - Ripe",
+          "min_20kg": 200,
+          "modal_20kg": 250,
+          "max_20kg": 300
+        },
+        {
+          "id": "okra",
+          "crop_gu": "ભીંડા",
+          "variety": "Bhindi",
+          "min_20kg": 800,
+          "modal_20kg": 900,
+          "max_20kg": 1000
+        },
+        {
+          "id": "bottle-gourd",
+          "crop_gu": "દૂધી",
+          "min_20kg": 300,
+          "modal_20kg": 350,
+          "max_20kg": 400
+        },
+        {
+          "id": "brinjal",
+          "crop_gu": "રીંગણ",
+          "min_20kg": 300,
+          "modal_20kg": 400,
+          "max_20kg": 500
+        },
+        {
+          "id": "cabbage",
+          "crop_gu": "કોબી",
+          "min_20kg": 200,
+          "modal_20kg": 250,
+          "max_20kg": 300
+        },
+        {
+          "id": "capsicum",
+          "crop_gu": "કેપ્સિકમ મરચા",
+          "min_20kg": 600,
+          "modal_20kg": 650,
+          "max_20kg": 700
+        },
+        {
+          "id": "carrot",
+          "crop_gu": "ગાજર",
+          "min_20kg": 400,
+          "modal_20kg": 450,
+          "max_20kg": 500
+        },
+        {
+          "id": "cauliflower",
+          "crop_gu": "ફુલેવર",
+          "min_20kg": 300,
+          "modal_20kg": 350,
+          "max_20kg": 400
+        },
+        {
+          "id": "sapota",
+          "crop_gu": "ચીકુ",
+          "variety": "Sapota",
+          "min_20kg": 900,
+          "modal_20kg": 950,
+          "max_20kg": 1000
+        },
+        {
+          "id": "coriander-leaves",
+          "crop_gu": "લીલા ધાણા",
+          "variety": "Coriander",
+          "min_20kg": 800,
+          "modal_20kg": 900,
+          "max_20kg": 1000
+        },
+        {
+          "id": "cowpea",
+          "crop_gu": "ચોળા",
+          "variety": "Cowpea (Veg)",
+          "min_20kg": 800,
+          "modal_20kg": 900,
+          "max_20kg": 1000
+        },
+        {
+          "id": "green-chilli",
+          "crop_gu": "લીલા મરચા",
+          "variety": "Green Chilly",
+          "min_20kg": 500,
+          "modal_20kg": 750,
+          "max_20kg": 1000
+        },
+        {
+          "id": "guar",
+          "crop_gu": "ગુવારફળી",
+          "variety": "Guaar",
+          "min_20kg": 1200,
+          "modal_20kg": 1300,
+          "max_20kg": 1400
+        },
+        {
+          "id": "lemon",
+          "crop_gu": "લીંબુ",
+          "min_20kg": 1000,
+          "modal_20kg": 1100,
+          "max_20kg": 1200
+        },
+        {
+          "id": "little-gourd",
+          "crop_gu": "ટીંડોળા",
+          "variety": "Little gourd (Kundru)",
+          "min_20kg": 1200,
+          "modal_20kg": 1250,
+          "max_20kg": 1300
+        },
+        {
+          "id": "long-melon",
+          "crop_gu": "કાકડી (કાકરી)",
+          "variety": "Long Melon (Kakri)",
+          "min_20kg": 500,
+          "modal_20kg": 550,
+          "max_20kg": 600
+        },
+        {
+          "id": "fenugreek-leaves",
+          "crop_gu": "મેથીની ભાજી",
+          "variety": "Methi",
+          "min_20kg": 800,
+          "modal_20kg": 850,
+          "max_20kg": 900
+        },
+        {
           "id": "onion",
           "crop_gu": "ડુંગળી",
           "min_20kg": 280,
           "modal_20kg": 390,
           "max_20kg": 500
+        },
+        {
+          "id": "papaya",
+          "crop_gu": "પપૈયા",
+          "min_20kg": 250,
+          "modal_20kg": 275,
+          "max_20kg": 300
+        },
+        {
+          "id": "pigeon-pea-pods",
+          "crop_gu": "તુવેરની શીંગો",
+          "variety": "Pigeon Pea (Arhar Fali)",
+          "min_20kg": 1000,
+          "modal_20kg": 1050,
+          "max_20kg": 1100
+        },
+        {
+          "id": "pointed-gourd",
+          "crop_gu": "પરવળ",
+          "variety": "Pointed gourd (Parval)",
+          "min_20kg": 1200,
+          "modal_20kg": 1300,
+          "max_20kg": 1400
         },
         {
           "id": "potato",
@@ -583,20 +1481,6 @@
           "min_20kg": 200,
           "modal_20kg": 300,
           "max_20kg": 400
-        },
-        {
-          "id": "brinjal",
-          "crop_gu": "રીંગણ",
-          "min_20kg": 300,
-          "modal_20kg": 400,
-          "max_20kg": 500
-        },
-        {
-          "id": "green-chilli",
-          "crop_gu": "લીલા મરચા",
-          "min_20kg": 500,
-          "modal_20kg": 750,
-          "max_20kg": 1000
         }
       ]
     }
