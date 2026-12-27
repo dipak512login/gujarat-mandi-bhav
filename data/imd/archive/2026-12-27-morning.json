@@ -1,0 +1,123 @@
+{
+  "analysis_based_on_ist": "05:30",
+  "caveats": [
+    "Bulletin prints Time of Issue: 0810 Hrs IST (MORNING); recorded here as 08:10 IST.",
+    "Analysis states minimum temperatures are in the range of 10-15C over many parts of Gujarat State; no station-wise Gujarat max/min values in bulletin text.",
+    "This issue contains no sub-divisional 7-day rainfall forecast table; Gujarat rainfall is read from the West India summary and Day 1-7 warning tables.",
+    "Fisherman warning states no wind speed in this issue."
+  ],
+  "fetched_at_ist": "2026-12-27T09:08:04+05:30",
+  "gujarat": {
+    "fisherman": "Fishermen are advised not to venture into North Gujarat coast on 27th & 28th Dec.",
+    "rain": "No rainfall for Gujarat Region or Saurashtra & Kutch is mentioned in the West India summary or the Day 1-7 warning tables for 27 Dec-2 Jan.",
+    "temperature": "Gradual fall in minimum temperatures by 2-3C over Central India and Gujarat State till 28 Dec and rise by 2-3C thereafter.",
+    "temperature_gu": "28 ડિસેમ્બર સુધી ગુજરાતમાં લઘુતમ તાપમાન ધીમે ધીમે 2–3° ઘટશે અને પછી ધીમે ધીમે 2–3° વધશે.",
+    "warnings": [
+      {
+        "area": [
+          "saurashtra_kutch"
+        ],
+        "date": "2026-12-27",
+        "spread": "isolated",
+        "type": "cold_wave",
+        "warning": "Cold Wave conditions very likely at isolated places over Saurashtra & Kutch"
+      },
+      {
+        "area": [
+          "north_gujarat_coast"
+        ],
+        "date": "2026-12-27",
+        "type": "fishermen",
+        "warning": "Fishermen are advised not to venture into North Gujarat coast"
+      },
+      {
+        "area": [
+          "saurashtra_kutch"
+        ],
+        "date": "2026-12-28",
+        "spread": "isolated",
+        "type": "cold_wave",
+        "warning": "Cold Wave conditions very likely at isolated places over Saurashtra & Kutch"
+      },
+      {
+        "area": [
+          "north_gujarat_coast"
+        ],
+        "date": "2026-12-28",
+        "type": "fishermen",
+        "warning": "Fishermen are advised not to venture into North Gujarat coast"
+      },
+      {
+        "date": "2026-12-29",
+        "warning": null
+      },
+      {
+        "date": "2026-12-30",
+        "warning": null
+      },
+      {
+        "date": "2026-12-31",
+        "warning": null
+      },
+      {
+        "date": "2027-01-01",
+        "warning": null
+      },
+      {
+        "date": "2027-01-02",
+        "warning": null
+      }
+    ]
+  },
+  "issue_date": "2026-12-27",
+  "issue_label": "MORNING",
+  "issue_time_ist": "08:10",
+  "schema": 1,
+  "source": "IMD All India Weather Forecast Bulletin",
+  "source_url": "https://city.imd.gov.in/mausam_admin/api/v1/latest/nwfc/aiwfb",
+  "status": "current",
+  "systems": [
+    {
+      "detail": "Trough in middle tropospheric westerlies runs roughly along Long. 68E to the north of Lat. 30N.",
+      "name": "Western Disturbance",
+      "name_gu": "પશ્ચિમી વિક્ષોભ",
+      "where_gu": "30° ઉત્તર અક્ષાંશની ઉત્તરે, આશરે 68° પૂર્વ રેખાંશ સાથે"
+    },
+    {
+      "detail": "Over central parts of north Pakistan & adjoining Punjab at 0.9 km above mean sea level.",
+      "name": "Induced cyclonic circulation",
+      "name_gu": "પ્રેરિત ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "ઉત્તર પાકિસ્તાનના મધ્ય ભાગો અને નજીકના પંજાબ ઉપર"
+    },
+    {
+      "detail": "Over north interior Tamil Nadu & neighbourhood at 0.9 km above mean sea level.",
+      "name": "Cyclonic circulation",
+      "name_gu": "ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "ઉત્તર આંતરિક તમિલનાડુ અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "From the cyclonic circulation over north interior Tamil Nadu to south Konkan across north interior Karnataka & south Madhya Maharashtra at 0.9 km above mean sea level. Persists.",
+      "name": "Trough",
+      "name_gu": "ટ્રફ (દબાણની ખાઈ)",
+      "where_gu": "ઉત્તર આંતરિક તમિલનાડુથી દક્ષિણ કોંકણ સુધી"
+    },
+    {
+      "detail": "Over south Bangladesh & neighbourhood at 0.9 km above mean sea level. Persists.",
+      "name": "Cyclonic circulation",
+      "name_gu": "ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "દક્ષિણ બાંગ્લાદેશ અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Yesterday's trough from south coastal Andhra Pradesh to north Tamil Nadu across north coastal Tamil Nadu at 0.9 km above mean sea level has become less marked.",
+      "name": "Trough",
+      "name_gu": "ટ્રફ (દબાણની ખાઈ)",
+      "where_gu": "દક્ષિણ કિનારાના આંધ્ર પ્રદેશથી ઉત્તર તમિલનાડુ સુધી"
+    },
+    {
+      "detail": "Fresh Western Disturbance is likely to affect Western Himalayan Region from 30 Dec 2026.",
+      "name": "Fresh Western Disturbance",
+      "name_gu": "નવો પશ્ચિમી વિક્ષોભ",
+      "where_gu": "30 ડિસેમ્બરથી પશ્ચિમ હિમાલય વિસ્તારને અસર કરી શકે છે"
+    }
+  ]
+}
