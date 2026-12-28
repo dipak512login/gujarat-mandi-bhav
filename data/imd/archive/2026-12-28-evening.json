@@ -1,0 +1,141 @@
+{
+  "analysis_based_on_ist": "14:30",
+  "caveats": [
+    "Bulletin prints Time of Issue: 1630 hours IST (Evening); recorded here as 16:30 IST.",
+    "No station-wise Gujarat max/min values in bulletin text."
+  ],
+  "fetched_at_ist": "2026-12-28T20:52:50+05:30",
+  "gujarat": {
+    "fisherman": "Arabian Sea: Squally weather with wind speed 45-55 kmph gusting to 65 kmph very likely along and off Pakistan and adjoining North Gujarat coasts and over northwest Arabian Sea during 28-31 Dec; fishermen advised not to venture into these areas during the above-mentioned period.",
+    "rain": "Gujarat Region: DRY and Saurashtra & Kutch: DRY for every day 29 Dec 2026 to 4 Jan 2027 in the rainfall forecast table.",
+    "temperature": "No significant change in the minimum temperature likely over Gujarat State till 29th December and gradual rise by 2-4C thereafter.",
+    "temperature_gu": "29 ડિસેમ્બર સુધી ગુજરાતમાં લઘુતમ તાપમાનમાં ખાસ ફેરફાર નહીં થાય અને પછી ધીમે ધીમે 2–4° વધશે.",
+    "warnings": [
+      {
+        "area": [
+          "saurashtra_kutch"
+        ],
+        "date": "2026-12-28",
+        "spread": "isolated",
+        "type": "cold_wave",
+        "warning": "Cold Wave conditions very likely at isolated pockets over Saurashtra & Kutch"
+      },
+      {
+        "area": [
+          "north_gujarat_coast"
+        ],
+        "date": "2026-12-28",
+        "type": "fishermen",
+        "warning": "Squally weather with wind speed 45-55 kmph gusting to 65 kmph very likely along and off Pakistan and adjoining North Gujarat coasts and over northwest Arabian Sea; fishermen advised not to venture into these areas"
+      },
+      {
+        "area": [
+          "saurashtra_kutch"
+        ],
+        "date": "2026-12-29",
+        "spread": "isolated",
+        "type": "cold_wave",
+        "warning": "Cold Wave conditions very likely at isolated pockets over Saurashtra & Kutch"
+      },
+      {
+        "area": [
+          "north_gujarat_coast"
+        ],
+        "date": "2026-12-29",
+        "type": "fishermen",
+        "warning": "Squally weather with wind speed 45-55 kmph gusting to 65 kmph very likely along and off Pakistan and adjoining North Gujarat coasts and over northwest Arabian Sea; fishermen advised not to venture into these areas"
+      },
+      {
+        "area": [
+          "north_gujarat_coast"
+        ],
+        "date": "2026-12-30",
+        "type": "fishermen",
+        "warning": "Squally weather with wind speed 45-55 kmph gusting to 65 kmph very likely along and off Pakistan and adjoining North Gujarat coasts and over northwest Arabian Sea; fishermen advised not to venture into these areas"
+      },
+      {
+        "area": [
+          "north_gujarat_coast"
+        ],
+        "date": "2026-12-31",
+        "type": "fishermen",
+        "warning": "Squally weather with wind speed 45-55 kmph gusting to 65 kmph very likely along and off Pakistan and adjoining North Gujarat coasts and over northwest Arabian Sea; fishermen advised not to venture into these areas"
+      },
+      {
+        "date": "2027-01-01",
+        "warning": null
+      },
+      {
+        "date": "2027-01-02",
+        "warning": null
+      },
+      {
+        "date": "2027-01-03",
+        "warning": null
+      }
+    ]
+  },
+  "issue_date": "2026-12-28",
+  "issue_label": "EVENING",
+  "issue_time_ist": "16:30",
+  "schema": 1,
+  "source": "IMD All India Weather Forecast Bulletin",
+  "source_url": "https://city.imd.gov.in/mausam_admin/api/v1/latest/nwfc/aiwfb",
+  "status": "current",
+  "systems": [
+    {
+      "detail": "Over north Pakistan and neighbourhood persists.",
+      "name": "Western Disturbance",
+      "name_gu": "પશ્ચિમી વિક્ષોભ",
+      "where_gu": "ઉત્તર પાકિસ્તાન અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Over northwest Rajasthan and neighbourhood persists.",
+      "name": "Cyclonic circulation",
+      "name_gu": "ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "ઉત્તર-પશ્ચિમ રાજસ્થાન અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Over north Madhya Maharashtra and neighbourhood persists.",
+      "name": "Cyclonic circulation",
+      "name_gu": "ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "ઉત્તર મધ્ય મહારાષ્ટ્ર અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Over the Comorin area and neighbourhood persists.",
+      "name": "Cyclonic circulation",
+      "name_gu": "ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "કોમોરિન વિસ્તાર અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Over the southeast Bay of Bengal and neighbourhood persists.",
+      "name": "Cyclonic circulation",
+      "name_gu": "ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "દક્ષિણ-પૂર્વ બંગાળની ખાડી અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Over the southwest Bay of Bengal off the Tamil Nadu coast persists.",
+      "name": "Trough in easterlies",
+      "name_gu": "પૂર્વીય પવનો માં ટ્રફ",
+      "where_gu": "તમિલનાડુ કિનારા પાસે દક્ષિણ-પશ્ચિમ બંગાળની ખાડી ઉપર"
+    },
+    {
+      "detail": "With its axis at 3.1 km above mean sea level, runs roughly along longitude 73E to the north of latitude 30N.",
+      "name": "Trough in westerlies",
+      "name_gu": "પશ્ચિમી પવનો માં ટ્રફ",
+      "where_gu": "લગભગ 73°E રેખાંશ અને 30°N અક્ષાંશની ઉત્તરે"
+    },
+    {
+      "detail": "Likely to affect northwest India from 30th December.",
+      "name": "Fresh Western Disturbance",
+      "name_gu": "નવો પશ્ચિમી વિક્ષોભ",
+      "where_gu": "ઉત્તર-પશ્ચિમ ભારત"
+    },
+    {
+      "detail": "Another fresh Western Disturbance likely to affect northwest India from 01st January.",
+      "name": "Fresh Western Disturbance",
+      "name_gu": "નવો પશ્ચિમી વિક્ષોભ",
+      "where_gu": "ઉત્તર-પશ્ચિમ ભારત"
+    }
+  ]
+}
