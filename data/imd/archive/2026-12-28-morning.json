@@ -1,0 +1,101 @@
+{
+  "analysis_based_on_ist": "05:30",
+  "caveats": [
+    "Bulletin prints Time of Issue: 0815 hours IST (MORNING); recorded here as 08:15 IST.",
+    "Fishermen Warning heading in this issue is followed by no text; fishermen advice for North Gujarat coast is from the Day 2-4 (29-31 Dec) squally weather warnings.",
+    "No station-wise Gujarat max/min values in bulletin text."
+  ],
+  "fetched_at_ist": "2026-12-28T09:05:34+05:30",
+  "gujarat": {
+    "fisherman": "Squally weather with wind speed 45-55 kmph gusting to 65 kmph very likely over westcentral and adjoining northwest Arabian Sea and along & off Pakistan, North Gujarat and adjoining Iran coasts during 29-31 Dec; fishermen advised not to venture into these areas.",
+    "rain": "No rainfall for Gujarat Region or Saurashtra & Kutch is mentioned in the West India summary for 28 Dec-3 Jan.",
+    "temperature": "No significant change in minimum temperatures over Gujarat during next 24 hours and fall by 2-3C during subsequent 2 days and rise by 2-3C during subsequent 3 days.",
+    "temperature_gu": "આગામી 24 કલાકમાં ગુજરાતમાં લઘુતમ તાપમાનમાં ખાસ ફેરફાર નહીં થાય, પછીના 2 દિવસમાં 2–3° ઘટશે અને તે પછીના 3 દિવસમાં 2–3° વધશે.",
+    "warnings": [
+      {
+        "area": [
+          "saurashtra_kutch"
+        ],
+        "date": "2026-12-28",
+        "spread": "isolated",
+        "type": "cold_wave",
+        "warning": "Cold Wave conditions very likely at isolated places over Saurashtra & Kutch"
+      },
+      {
+        "area": [
+          "north_gujarat_coast"
+        ],
+        "date": "2026-12-29",
+        "type": "fishermen",
+        "warning": "Squally weather with wind speed 45-55 kmph gusting to 65 kmph very likely over westcentral and adjoining northwest Arabian Sea and along & off Pakistan, North Gujarat and adjoining Iran coasts; fishermen advised not to venture into these areas"
+      },
+      {
+        "area": [
+          "north_gujarat_coast"
+        ],
+        "date": "2026-12-30",
+        "type": "fishermen",
+        "warning": "Squally weather with wind speed 45-55 kmph gusting to 65 kmph very likely over westcentral and adjoining northwest Arabian Sea and along & off Pakistan, North Gujarat and adjoining Iran coasts; fishermen advised not to venture into these areas"
+      },
+      {
+        "area": [
+          "north_gujarat_coast"
+        ],
+        "date": "2026-12-31",
+        "type": "fishermen",
+        "warning": "Squally weather with wind speed 45-55 kmph gusting to 65 kmph very likely over westcentral and adjoining northwest Arabian Sea and along & off Pakistan, North Gujarat and adjoining Iran coasts; fishermen advised not to venture into these areas"
+      },
+      {
+        "date": "2027-01-01",
+        "warning": null
+      },
+      {
+        "date": "2027-01-02",
+        "warning": null
+      },
+      {
+        "date": "2027-01-03",
+        "warning": null
+      }
+    ]
+  },
+  "issue_date": "2026-12-28",
+  "issue_label": "MORNING",
+  "issue_time_ist": "08:15",
+  "schema": 1,
+  "source": "IMD All India Weather Forecast Bulletin",
+  "source_url": "https://city.imd.gov.in/mausam_admin/api/v1/latest/nwfc/aiwfb",
+  "status": "current",
+  "systems": [
+    {
+      "detail": "As a cyclonic circulation over north Pakistan & neighbourhood at 3.1 km above mean sea level, with trough aloft with its axis at 5.8 km above mean sea level roughly along Long. 68E to the north of Lat. 28N.",
+      "name": "Western Disturbance",
+      "name_gu": "પશ્ચિમી વિક્ષોભ",
+      "where_gu": "ઉત્તર પાકિસ્તાન અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "As a cyclonic circulation over north Iran & neighbourhood at 3.1 km above mean sea level, with trough aloft with its axis at 5.8 km above mean sea level roughly along Long. 55E to the north of Lat. 32N.",
+      "name": "Western Disturbance",
+      "name_gu": "પશ્ચિમી વિક્ષોભ",
+      "where_gu": "ઉત્તર ઈરાન અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Over northeast Assam & neighbourhood at 0.9 km above mean sea level.",
+      "name": "Cyclonic circulation",
+      "name_gu": "ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "ઉત્તર-પૂર્વ આસામ અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Over south interior Karnataka & neighbourhood at 0.9 km above mean sea level.",
+      "name": "Cyclonic circulation",
+      "name_gu": "ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "દક્ષિણ આંતરિક કર્ણાટક અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Over north Chhattisgarh & neighbourhood at 1.5 km above mean sea level.",
+      "name": "Cyclonic circulation",
+      "name_gu": "ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "ઉત્તર છત્તીસગઢ અને આસપાસના વિસ્તાર ઉપર"
+    }
+  ]
+}
