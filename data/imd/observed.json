@@ -7,5 +7,5 @@
   "stations": [
     {"station": "Ahmedabad", "max": 28.5, "max_date": "2026-12-25", "max_dep": -0.3, "min": 14.6, "min_dep": 1.6, "rain_mm": 0, "rh0830": 59, "rh1730": 41}
   ],
-  "note": "IMD current page showed Ahmedabad only on 26 Dec 2026. On 27 Dec 2026 both the IMD current page and the full Gujarat daily report PDF returned 404 Not Found, so no 27 Dec report could be read; last good 26 Dec data kept and marked stale. Rainfall NIL recorded as 0."
+  "note": "IMD current page showed Ahmedabad only on 26 Dec 2026. On 27 Dec 2026 and again on 28 Dec 2026 both the IMD current page and the full Gujarat daily report PDF returned 404 Not Found (the IMD Ahmedabad centre page also returned 404 on 28 Dec), so no 27 or 28 Dec report could be read; last good 26 Dec data kept and marked stale. Rainfall NIL recorded as 0."
 }
