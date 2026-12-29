@@ -1,0 +1,105 @@
+{
+  "analysis_based_on_ist": "05:30",
+  "caveats": [
+    "Bulletin prints Time of Issue: 0805 hours IST (Morning); recorded here as 08:05 IST.",
+    "Rainfall forecast table columns mapped by position to Day 1 to Day 7 (29 Dec 2026 to 4 Jan 2027).",
+    "No station-wise Gujarat max/min values in bulletin text."
+  ],
+  "fetched_at_ist": "2026-12-29T09:08:14+05:30",
+  "gujarat": {
+    "fisherman": "Arabian Sea: Fishermen advised not to venture along and off Pakistan and North Gujarat coasts on 29 Dec and along and off North Gujarat coasts during 30-31 Dec; squally weather with wind speed 40-50 kmph gusting to 60 kmph very likely along and off North Gujarat coasts during 29-31 Dec.",
+    "rain": "Gujarat Region: DRY and Saurashtra & Kutch: DRY for every day 29 Dec 2026 to 4 Jan 2027 in the rainfall forecast table.",
+    "temperature": "Minimum temperatures likely to fall by 2-3C over Gujarat State during next 2 days and rise by 2-3C thereafter.",
+    "temperature_gu": "આગામી 2 દિવસમાં ગુજરાતમાં લઘુતમ તાપમાન 2–3° ઘટવાની શક્યતા છે અને પછી 2–3° વધશે.",
+    "warnings": [
+      {
+        "area": [
+          "saurashtra_kutch"
+        ],
+        "date": "2026-12-29",
+        "spread": "isolated",
+        "type": "cold_wave",
+        "warning": "Cold Wave conditions very likely at isolated pockets over Saurashtra & Kutch"
+      },
+      {
+        "area": [
+          "north_gujarat_coast"
+        ],
+        "date": "2026-12-29",
+        "type": "fishermen",
+        "warning": "Squally weather with wind speed 40-50 kmph gusting to 60 kmph very likely along and off North Gujarat coasts; fishermen advised not to venture into Arabian Sea along and off Pakistan and North Gujarat coasts"
+      },
+      {
+        "area": [
+          "north_gujarat_coast"
+        ],
+        "date": "2026-12-30",
+        "type": "fishermen",
+        "warning": "Squally weather with wind speed 40-50 kmph gusting to 60 kmph very likely along and off North Gujarat coasts; fishermen advised not to venture into Arabian Sea along and off North Gujarat coasts"
+      },
+      {
+        "area": [
+          "north_gujarat_coast"
+        ],
+        "date": "2026-12-31",
+        "type": "fishermen",
+        "warning": "Squally weather with wind speed 40-50 kmph gusting to 60 kmph very likely along and off North Gujarat coasts; fishermen advised not to venture into Arabian Sea along and off North Gujarat coasts"
+      },
+      {
+        "date": "2027-01-01",
+        "warning": null
+      },
+      {
+        "date": "2027-01-02",
+        "warning": null
+      },
+      {
+        "date": "2027-01-03",
+        "warning": null
+      },
+      {
+        "date": "2027-01-04",
+        "warning": null
+      }
+    ]
+  },
+  "issue_date": "2026-12-29",
+  "issue_label": "MORNING",
+  "issue_time_ist": "08:05",
+  "schema": 1,
+  "source": "IMD All India Weather Forecast Bulletin",
+  "source_url": "https://city.imd.gov.in/mausam_admin/api/v1/latest/nwfc/aiwfb",
+  "status": "current",
+  "systems": [
+    {
+      "detail": "As a cyclonic circulation over north Pakistan and neighbourhood at 3.1 to 5.8 km above mean sea level.",
+      "name": "Western Disturbance",
+      "name_gu": "પશ્ચિમી વિક્ષોભ",
+      "where_gu": "ઉત્તર પાકિસ્તાન અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Core winds 130 knots at 12.6 km above mean sea level over northeast India.",
+      "name": "Subtropical westerly jet stream",
+      "name_gu": "ઉપોષ્ણકટિબંધીય પશ્ચિમી જેટ સ્ટ્રીમ",
+      "where_gu": "ઉત્તર-પૂર્વ ભારત ઉપર"
+    },
+    {
+      "detail": "Upper-air cyclonic circulation over south interior Karnataka and neighbourhood at 0.9 km above mean sea level.",
+      "name": "Cyclonic circulation",
+      "name_gu": "ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "દક્ષિણ આંતરિક કર્ણાટક અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Over the southwest Bay of Bengal and adjoining Sri Lanka coast at 0.9 km above mean sea level.",
+      "name": "Trough in easterlies",
+      "name_gu": "પૂર્વીય પવનો માં ટ્રફ",
+      "where_gu": "શ્રીલંકા કિનારા પાસે દક્ષિણ-પશ્ચિમ બંગાળની ખાડી ઉપર"
+    },
+    {
+      "detail": "Another Western Disturbance likely to affect the Western Himalayan Region from 30th December.",
+      "name": "Fresh Western Disturbance",
+      "name_gu": "નવો પશ્ચિમી વિક્ષોભ",
+      "where_gu": "પશ્ચિમ હિમાલય વિસ્તાર"
+    }
+  ]
+}
