@@ -1,0 +1,129 @@
+{
+  "analysis_based_on_ist": "08:30",
+  "caveats": [
+    "Bulletin prints Time of Issue: 1310 hours IST (MID-DAY); recorded here as 13:10 IST.",
+    "Rainfall forecast table columns mapped by position to Day 1 to Day 7 (29 Dec 2026 to 4 Jan 2027).",
+    "No station-wise Gujarat max/min values in bulletin text."
+  ],
+  "fetched_at_ist": "2026-12-29T14:51:58+05:30",
+  "gujarat": {
+    "fisherman": "Arabian Sea: Along and off Pakistan, north Gujarat coast and adjoining some parts of northwest Arabian Sea till 31st December.",
+    "rain": "Gujarat Region: DRY and Saurashtra & Kutch: DRY for every day 29 Dec 2026 to 4 Jan 2027 in the rainfall forecast table.",
+    "temperature": "Gradual rise in the minimum temperature likely over Gujarat State by 2-4°C till 04th and no significant change thereafter.",
+    "temperature_gu": "4 જાન્યુઆરી સુધી ગુજરાતમાં લઘુતમ તાપમાનમાં ધીમે ધીમે 2–4° વધારો થવાની શક્યતા છે અને પછી ખાસ ફેરફાર નહીં થાય.",
+    "warnings": [
+      {
+        "area": [
+          "saurashtra_kutch"
+        ],
+        "date": "2026-12-29",
+        "spread": "isolated",
+        "type": "cold_wave",
+        "warning": "Cold Wave conditions very likely at isolated places over Saurashtra & Kutch"
+      },
+      {
+        "area": [
+          "north_gujarat_coast"
+        ],
+        "date": "2026-12-29",
+        "type": "fishermen",
+        "warning": "Fisherman warning, Arabian Sea: along and off Pakistan, north Gujarat coast and adjoining some parts of northwest Arabian Sea till 31st December"
+      },
+      {
+        "area": [
+          "north_gujarat_coast"
+        ],
+        "date": "2026-12-30",
+        "type": "fishermen",
+        "warning": "Fisherman warning, Arabian Sea: along and off Pakistan, north Gujarat coast and adjoining some parts of northwest Arabian Sea till 31st December"
+      },
+      {
+        "area": [
+          "north_gujarat_coast"
+        ],
+        "date": "2026-12-31",
+        "type": "fishermen",
+        "warning": "Fisherman warning, Arabian Sea: along and off Pakistan, north Gujarat coast and adjoining some parts of northwest Arabian Sea till 31st December"
+      },
+      {
+        "date": "2027-01-01",
+        "warning": null
+      },
+      {
+        "date": "2027-01-02",
+        "warning": null
+      },
+      {
+        "date": "2027-01-03",
+        "warning": null
+      },
+      {
+        "date": "2027-01-04",
+        "warning": null
+      }
+    ]
+  },
+  "issue_date": "2026-12-29",
+  "issue_label": "MID-DAY",
+  "issue_time_ist": "13:10",
+  "schema": 1,
+  "source": "IMD All India Weather Forecast Bulletin",
+  "source_url": "https://city.imd.gov.in/mausam_admin/api/v1/latest/nwfc/aiwfb",
+  "status": "current",
+  "systems": [
+    {
+      "detail": "As a cyclonic circulation over north Pakistan and adjoining Punjab, between 3.1 and 9.4 km above mean sea level.",
+      "name": "Western Disturbance",
+      "name_gu": "પશ્ચિમી વિક્ષોભ",
+      "where_gu": "ઉત્તર પાકિસ્તાન અને તેને અડીને આવેલા પંજાબ ઉપર"
+    },
+    {
+      "detail": "Now lies over Punjab & neighbourhood at 1.5 km above mean sea level.",
+      "name": "Induced cyclonic circulation",
+      "name_gu": "પ્રેરિત ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "પંજાબ અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Lies over Gujarat & neighbourhood at 1.5 km above mean sea level.",
+      "name": "Upper-air cyclonic circulation",
+      "name_gu": "ઉપરી હવાનું ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "ગુજરાત અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Runs from the cyclonic circulation associated with the Western Disturbance over Punjab & neighbourhood to eastcentral Arabian Sea across the embedded cyclonic circulation over Gujarat & neighbourhood at 1.5 km above mean sea level.",
+      "name": "Trough",
+      "name_gu": "ટ્રફ",
+      "where_gu": "પંજાબથી ગુજરાત ઉપરના પરિભ્રમણ થઈને પૂર્વ-મધ્ય અરબી સમુદ્ર સુધી"
+    },
+    {
+      "detail": "Over southwest Madhya Pradesh & neighbourhood at 0.9 km above mean sea level persists.",
+      "name": "Upper-air cyclonic circulation",
+      "name_gu": "ઉપરી હવાનું ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "દક્ષિણ-પશ્ચિમ મધ્ય પ્રદેશ અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Over south Kerala & neighbourhood persists and now seen at 1.5 km above mean sea level.",
+      "name": "Upper-air cyclonic circulation",
+      "name_gu": "ઉપરી હવાનું ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "દક્ષિણ કેરળ અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Over central parts of Assam now lies over south Assam at 1.5 km above mean sea level.",
+      "name": "Upper-air cyclonic circulation",
+      "name_gu": "ઉપરી હવાનું ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "દક્ષિણ આસામ ઉપર"
+    },
+    {
+      "detail": "Likely to affect northwest India from 2nd January 2027.",
+      "name": "Fresh Western Disturbance",
+      "name_gu": "નવો પશ્ચિમી વિક્ષોભ",
+      "where_gu": "ઉત્તર-પશ્ચિમ ભારત"
+    },
+    {
+      "detail": "Over East Equatorial Indian Ocean and adjoining southeast & southwest Bay of Bengal extending up to 1.5 km above mean sea level has become less marked.",
+      "name": "Cyclonic circulation",
+      "name_gu": "ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "પૂર્વ વિષુવવૃત્તીય હિંદ મહાસાગર અને તેને અડીને આવેલી દક્ષિણ-પૂર્વ તથા દક્ષિણ-પશ્ચિમ બંગાળની ખાડી ઉપર"
+    }
+  ]
+}
