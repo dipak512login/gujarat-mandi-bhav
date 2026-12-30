@@ -1,0 +1,96 @@
+{
+  "analysis_based_on_ist": "17:30",
+  "caveats": [
+    "Bulletin prints Time of Issue: 2030 HOURS IST (NIGHT); recorded here as 20:30 IST.",
+    "Fisherman warning for north Gujarat coast is for 30th December only in this issue, with squally weather wind speed reaching 40-50 kmph gusting to 60 kmph.",
+    "Rainfall forecast table: Day 1 to Day 7 are 30 Dec 2026 to 5 Jan 2027.",
+    "No Gujarat, Saurashtra or Kutch entry in the Day 1 to Day 7 warning tables in this issue.",
+    "No station-wise Gujarat max/min values in bulletin text."
+  ],
+  "fetched_at_ist": "2026-12-30T20:51:56+05:30",
+  "gujarat": {
+    "fisherman": "Arabian Sea: Squally weather with wind speed reaching 40-50 kmph gusting to 60 kmph likely to prevail along and off north Gujarat and Pakistan coast adjoining some parts of north Arabian Sea on 30th December. Fishermen are advised not to venture into these areas during the above mentioned period.",
+    "rain": "Gujarat Region: DRY and Saurashtra & Kutch: DRY for every day 30 Dec 2026 to 5 Jan 2027 in the rainfall forecast table.",
+    "temperature": "Gradual rise in the minimum temperature likely over Gujarat State by 2-4°C till 04th and gradual fall by 2-4°C thereafter.",
+    "temperature_gu": "4 જાન્યુઆરી સુધી ગુજરાતમાં લઘુતમ તાપમાનમાં ધીમે ધીમે 2–4° વધારો થવાની અને ત્યારબાદ ધીમે ધીમે 2–4° ઘટાડો થવાની શક્યતા છે.",
+    "warnings": [
+      {
+        "area": [
+          "north_gujarat_coast"
+        ],
+        "date": "2026-12-30",
+        "type": "fishermen",
+        "warning": "Fisherman warning, Arabian Sea: squally weather with wind speed reaching 40-50 kmph gusting to 60 kmph likely to prevail along and off north Gujarat and Pakistan coast adjoining some parts of north Arabian Sea on 30th December"
+      },
+      {
+        "date": "2026-12-31",
+        "warning": null
+      },
+      {
+        "date": "2027-01-01",
+        "warning": null
+      },
+      {
+        "date": "2027-01-02",
+        "warning": null
+      },
+      {
+        "date": "2027-01-03",
+        "warning": null
+      },
+      {
+        "date": "2027-01-04",
+        "warning": null
+      },
+      {
+        "date": "2027-01-05",
+        "warning": null
+      }
+    ]
+  },
+  "issue_date": "2026-12-30",
+  "issue_label": "NIGHT",
+  "issue_time_ist": "20:30",
+  "schema": 1,
+  "source": "IMD All India Weather Forecast Bulletin",
+  "source_url": "https://city.imd.gov.in/mausam_admin/api/v1/latest/nwfc/aiwfb",
+  "status": "current",
+  "systems": [
+    {
+      "detail": "Over Punjab and neighbourhood extending upto 3.1 km above mean sea level persists.",
+      "name": "Western Disturbance",
+      "name_gu": "પશ્ચિમી વિક્ષોભ",
+      "where_gu": "પંજાબ અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Over northeast Assam and neighbourhood at 1.5 km above mean sea level persists.",
+      "name": "Upper-air cyclonic circulation",
+      "name_gu": "ઉપરી હવાનું ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "ઉત્તર-પૂર્વ આસામ અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Over southwest Bay of Bengal off east Sri Lanka coast at 0.9 km above mean sea level persists.",
+      "name": "Upper-air cyclonic circulation",
+      "name_gu": "ઉપરી હવાનું ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "પૂર્વ શ્રીલંકા કિનારા પાસે દક્ષિણ-પશ્ચિમ બંગાળની ખાડી ઉપર"
+    },
+    {
+      "detail": "With core winds of the order 115 knots at 12.6 km above mean sea level prevails over northeast India.",
+      "name": "Subtropical westerly Jet Stream",
+      "name_gu": "ઉપઉષ્ણકટિબંધીય પશ્ચિમી જેટ સ્ટ્રીમ",
+      "where_gu": "ઉત્તર-પૂર્વ ભારત ઉપર"
+    },
+    {
+      "detail": "Likely to affect northwest India from 2nd January 2027.",
+      "name": "Fresh Western Disturbance",
+      "name_gu": "નવો પશ્ચિમી વિક્ષોભ",
+      "where_gu": "ઉત્તર-પશ્ચિમ ભારત"
+    },
+    {
+      "detail": "From northwest Uttar Pradesh to eastcentral Arabian Sea across East Rajasthan, West Madhya Pradesh and Gujarat state at 1.5 km above mean sea level has become less marked.",
+      "name": "Trough",
+      "name_gu": "ટ્રફ",
+      "where_gu": "ઉત્તર-પશ્ચિમ ઉત્તર પ્રદેશથી પૂર્વ રાજસ્થાન, પશ્ચિમ મધ્ય પ્રદેશ અને ગુજરાત થઈને પૂર્વ-મધ્ય અરબી સમુદ્ર સુધી"
+    }
+  ]
+}
