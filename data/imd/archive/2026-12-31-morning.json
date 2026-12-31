@@ -1,0 +1,85 @@
+{
+  "analysis_based_on_ist": "05:30",
+  "caveats": [
+    "Bulletin prints Date: 31st December 2026, Time of Issue: 0830 hours IST (MORNING); recorded here as 08:30 IST.",
+    "No Gujarat, Saurashtra or Kutch entry in the Day 1 to Day 7 warning sections in this issue, and no fisherman warning for the Gujarat coast.",
+    "No West India rainfall section and no 7-day rainfall forecast table in this issue, so no Gujarat Region or Saurashtra & Kutch rainfall rows are recorded.",
+    "No station-wise Gujarat max/min values in bulletin text."
+  ],
+  "fetched_at_ist": "2026-12-31T09:09:44+05:30",
+  "gujarat": {
+    "fisherman": "Arabian Sea: Over Comorin area till 04th January 2027, over Comorin area adjoining Gulf of Mannar, south Sri Lanka coast, WEIO and Maldives Islands from 01st January to 04th January. Along and off Somalia coast adjoining southwest, westcentral Arabian Sea & WEIO and along and off Yemen coast adjoining Gulf of Aden on 04th January 2027. Bay of Bengal: NIL.",
+    "rain": "No rainfall forecast for Gujarat Region or Saurashtra & Kutch is given in this bulletin.",
+    "temperature": "Gradual rise in the minimum temperature likely over Gujarat State by 2-4°C till 04th and gradual fall by 2-4°C thereafter.",
+    "temperature_gu": "4 જાન્યુઆરી સુધી ગુજરાતમાં લઘુતમ તાપમાનમાં ધીમે ધીમે 2–4° વધારો થવાની અને ત્યારબાદ ધીમે ધીમે 2–4° ઘટાડો થવાની શક્યતા છે.",
+    "warnings": [
+      {
+        "date": "2026-12-31",
+        "warning": null
+      },
+      {
+        "date": "2027-01-01",
+        "warning": null
+      },
+      {
+        "date": "2027-01-02",
+        "warning": null
+      },
+      {
+        "date": "2027-01-03",
+        "warning": null
+      },
+      {
+        "date": "2027-01-04",
+        "warning": null
+      },
+      {
+        "date": "2027-01-05",
+        "warning": null
+      },
+      {
+        "date": "2027-01-06",
+        "warning": null
+      }
+    ]
+  },
+  "issue_date": "2026-12-31",
+  "issue_label": "MORNING",
+  "issue_time_ist": "08:30",
+  "schema": 1,
+  "source": "IMD All India Weather Forecast Bulletin",
+  "source_url": "https://city.imd.gov.in/mausam_admin/api/v1/latest/nwfc/aiwfb",
+  "status": "current",
+  "systems": [
+    {
+      "detail": "As a cyclonic circulation over Punjab & neighbourhood at 3.1 km above mean sea level persists.",
+      "name": "Western Disturbance",
+      "name_gu": "પશ્ચિમી વિક્ષોભ",
+      "where_gu": "પંજાબ અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Over northeast Assam & neighbourhood extending upto 3.1 km above mean sea level persists.",
+      "name": "Upper-air cyclonic circulation",
+      "name_gu": "ઉપરી હવાનું ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "ઉત્તર-પૂર્વ આસામ અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Over southwest Bay of Bengal off east Sri Lanka coast extending upto 3.1 km above mean sea level persists.",
+      "name": "Upper-air cyclonic circulation",
+      "name_gu": "ઉપરી હવાનું ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "પૂર્વ શ્રીલંકા કિનારા પાસે દક્ષિણ-પશ્ચિમ બંગાળની ખાડી ઉપર"
+    },
+    {
+      "detail": "At 200 hPa with core winds of the order upto 156 knots at 12.6 km above mean sea level now prevails over Northeast India.",
+      "name": "Subtropical westerly Jet Stream",
+      "name_gu": "ઉપઉષ્ણકટિબંધીય પશ્ચિમી જેટ સ્ટ્રીમ",
+      "where_gu": "ઉત્તર-પૂર્વ ભારત ઉપર"
+    },
+    {
+      "detail": "Likely to affect northwest India from 2nd January 2027.",
+      "name": "Fresh Western Disturbance",
+      "name_gu": "નવો પશ્ચિમી વિક્ષોભ",
+      "where_gu": "ઉત્તર-પશ્ચિમ ભારત"
+    }
+  ]
+}
