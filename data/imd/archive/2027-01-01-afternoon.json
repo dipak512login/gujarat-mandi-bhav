@@ -1,0 +1,90 @@
+{
+  "analysis_based_on_ist": "08:30",
+  "caveats": [
+    "Bulletin prints Date: 01st January 2027, Time of Issue: 1330 hours IST (MID-DAY); recorded here as 13:30 IST.",
+    "No Gujarat, Saurashtra or Kutch entry in the Day 1 to Day 7 warning sections in this issue, and no fisherman warning for the Gujarat coast.",
+    "Rainfall forecast table columns are 01-Jan to 07-Jan 2027; warning sections are Day 1 to Day 7, 1 to 7 Jan 2027."
+  ],
+  "fetched_at_ist": "2027-01-01T15:00:56+05:30",
+  "gujarat": {
+    "fisherman": "Arabian Sea: Over Comorin area adjoining Gulf of Mannar, WEIO and Maldives Islands and along and off South Sri Lanka coast till 04th January 2027, Over Comorin area on 04th January, along and off Somalia coast adjoining WEIO & southwest and westcentral Arabian Sea and over Gulf of Aden during 2nd to 05th January 2027.",
+    "rain": "Gujarat Region: DRY and Saurashtra & Kutch: DRY for every day 1 Jan to 7 Jan 2027 in the rainfall forecast table.",
+    "temperature": "Gradual rise in the minimum temperature likely over Gujarat State by 2-4°C till 03rd and gradual fall by 2-4°C thereafter.",
+    "temperature_gu": "3 જાન્યુઆરી સુધી ગુજરાતમાં લઘુતમ તાપમાનમાં ધીમે ધીમે 2–4° વધારો થવાની અને ત્યારબાદ 2–4° ઘટાડો થવાની શક્યતા છે.",
+    "warnings": [
+      {
+        "date": "2027-01-01",
+        "warning": null
+      },
+      {
+        "date": "2027-01-02",
+        "warning": null
+      },
+      {
+        "date": "2027-01-03",
+        "warning": null
+      },
+      {
+        "date": "2027-01-04",
+        "warning": null
+      },
+      {
+        "date": "2027-01-05",
+        "warning": null
+      },
+      {
+        "date": "2027-01-06",
+        "warning": null
+      },
+      {
+        "date": "2027-01-07",
+        "warning": null
+      }
+    ]
+  },
+  "issue_date": "2027-01-01",
+  "issue_label": "MID-DAY",
+  "issue_time_ist": "13:30",
+  "schema": 1,
+  "source": "IMD All India Weather Forecast Bulletin",
+  "source_url": "https://city.imd.gov.in/mausam_admin/api/v1/latest/nwfc/aiwfb",
+  "status": "current",
+  "systems": [
+    {
+      "detail": "As a cyclonic circulation over Punjab & neighbourhood now lies over northeast Punjab & neighbourhood between 3.1 & 4.5 km above mean sea level. However, the trough aloft in middle tropospheric westerlies has moved away northeastwards.",
+      "name": "Western Disturbance",
+      "name_gu": "પશ્ચિમી વિક્ષોભ",
+      "where_gu": "ઉત્તર-પૂર્વ પંજાબ અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "As a cyclonic circulation lies over northeast Iran & neighbourhood at 3.1 km above mean sea level with a trough aloft in middle tropospheric westerlies with its axis at 5.8 km above mean sea level runs roughly along Long. 46°E to the north of Lat. 15°N.",
+      "name": "Fresh Western Disturbance",
+      "name_gu": "નવો પશ્ચિમી વિક્ષોભ",
+      "where_gu": "ઉત્તર-પૂર્વ ઈરાન અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Over northwest Uttar Pradesh & neighbourhood at 1.5 km above mean sea level persists.",
+      "name": "Upper air cyclonic circulation",
+      "name_gu": "ઉપરી હવાનું ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "ઉત્તર-પશ્ચિમ ઉત્તર પ્રદેશ અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Over East Bangladesh & neighbourhood persists and now extends upto 1.5 km above mean sea level.",
+      "name": "Upper air cyclonic circulation",
+      "name_gu": "ઉપરી હવાનું ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "પૂર્વ બાંગ્લાદેશ અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "At 200 hPa with core winds of the order upto 147 knots at 12.6 km above mean sea level continues to prevail over Northeast India.",
+      "name": "Subtropical Westerly Jet Stream",
+      "name_gu": "ઉપઉષ્ણકટિબંધીય પશ્ચિમી જેટ સ્ટ્રીમ",
+      "where_gu": "ઉત્તર-પૂર્વ ભારત ઉપર"
+    },
+    {
+      "detail": "Likely to affect Western Himalayan Region from 6th January 2027.",
+      "name": "Another fresh Western Disturbance",
+      "name_gu": "બીજો નવો પશ્ચિમી વિક્ષોભ",
+      "where_gu": "પશ્ચિમી હિમાલય વિસ્તાર"
+    }
+  ]
+}
