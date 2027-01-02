@@ -1,21 +1,17 @@
 {
-  "analysis_based_on_ist": "14:30",
+  "analysis_based_on_ist": "05:30",
   "caveats": [
-    "Bulletin prints Date: 01st January 2027, Time of Issue: 1630 hours IST (EVENING); recorded here as 16:30 IST.",
+    "Bulletin prints Date: 02nd January, 2027, Time of Issue: 0820 hours IST (MORNING); recorded here as 08:20 IST.",
     "No Gujarat, Saurashtra or Kutch entry in the Day 1 to Day 7 warning sections in this issue, and no fisherman warning for the Gujarat coast.",
-    "Rainfall forecast table columns are 01-Jan to 07-Jan 2027; warning sections are Day 1 to Day 7, 1 to 7 Jan 2027."
+    "Rainfall forecast table columns are 02-Jan to 08-Jan 2027; warning sections are Day 1 to Day 7, 2 to 8 Jan 2027."
   ],
-  "fetched_at_ist": "2027-01-01T20:51:13+05:30",
+  "fetched_at_ist": "2027-01-02T09:05:34+05:30",
   "gujarat": {
     "fisherman": "Arabian Sea: Over Comorin area adjoining Gulf of Mannar, WEIO and Maldives Islands and along and off South Sri Lanka coast till 04th January 2027, Over Comorin area on 04th January, along and off Somalia coast adjoining WEIO & southwest and westcentral Arabian Sea and over Gulf of Aden during 2nd to 05th January 2027.",
-    "rain": "Gujarat Region: DRY and Saurashtra & Kutch: DRY for every day 1 Jan to 7 Jan 2027 in the rainfall forecast table.",
+    "rain": "Gujarat Region: DRY and Saurashtra & Kutch: DRY for every day 2 Jan to 8 Jan 2027 in the rainfall forecast table.",
     "temperature": "Gradual rise in the minimum temperature likely over Gujarat State by 2-4°C till 03rd and gradual fall by 2-4°C thereafter.",
-    "temperature_gu": "3 જાન્યુઆરી સુધી ગુજરાતમાં લઘુતમ તાપમાનમાં ધીમે ધીમે 2–4° વધારો થવાની અને ત્યારબાદ 2–4° ઘટાડો થવાની શક્યતા છે.",
+    "temperature_gu": "3 જાન્યુઆરી સુધી ગુજરાતમાં લઘુતમ તાપમાનમાં ધીમે ધીમે 2–4° વધારો થવાની અને ત્યારબાદ ધીમે ધીમે 2–4° ઘટાડો થવાની શક્યતા છે.",
     "warnings": [
-      {
-        "date": "2027-01-01",
-        "warning": null
-      },
       {
         "date": "2027-01-02",
         "warning": null
@@ -39,52 +35,56 @@
       {
         "date": "2027-01-07",
         "warning": null
+      },
+      {
+        "date": "2027-01-08",
+        "warning": null
       }
     ]
   },
-  "issue_date": "2027-01-01",
-  "issue_label": "EVENING",
-  "issue_time_ist": "16:30",
+  "issue_date": "2027-01-02",
+  "issue_label": "MORNING",
+  "issue_time_ist": "08:20",
   "schema": 1,
   "source": "IMD All India Weather Forecast Bulletin",
   "source_url": "https://city.imd.gov.in/mausam_admin/api/v1/latest/nwfc/aiwfb",
   "status": "current",
   "systems": [
     {
-      "detail": "As a cyclonic circulation over northeast Punjab & neighbourhood between 3.1 & 4.5 km above mean sea level persists.",
+      "detail": "As a cyclonic circulation over north Pakistan & neighbourhood at 3.1 km above mean sea level persists.",
       "name": "Western Disturbance",
       "name_gu": "પશ્ચિમી વિક્ષોભ",
-      "where_gu": "ઉત્તર-પૂર્વ પંજાબ અને આસપાસના વિસ્તાર ઉપર"
+      "where_gu": "ઉત્તર પાકિસ્તાન અને આસપાસના વિસ્તાર ઉપર"
     },
     {
-      "detail": "As a cyclonic circulation over northeast Iran & neighbourhood at 3.1 km above mean sea level with a trough aloft in middle tropospheric westerlies with its axis at 5.8 km above mean sea level roughly along Long. 46°E to the north of Lat. 15°N persists.",
-      "name": "Western Disturbance",
-      "name_gu": "પશ્ચિમી વિક્ષોભ",
-      "where_gu": "ઉત્તર-પૂર્વ ઈરાન અને આસપાસના વિસ્તાર ઉપર"
+      "detail": "Over north Haryana & neighbourhood at 0.9 km above mean sea level persists.",
+      "name": "Cyclonic circulation",
+      "name_gu": "ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "ઉત્તર હરિયાણા અને આસપાસના વિસ્તાર ઉપર"
     },
     {
-      "detail": "Over northwest Uttar Pradesh & neighbourhood at 1.5 km above mean sea level persists.",
-      "name": "Upper air cyclonic circulation",
-      "name_gu": "ઉપરી હવાનું ચક્રવાતી પરિભ્રમણ",
-      "where_gu": "ઉત્તર-પશ્ચિમ ઉત્તર પ્રદેશ અને આસપાસના વિસ્તાર ઉપર"
+      "detail": "Over south interior Karnataka & neighbourhood at 0.9 km above mean sea level persists.",
+      "name": "Trough in easterlies",
+      "name_gu": "પૂર્વીય પવનોમાં ટ્રફ",
+      "where_gu": "દક્ષિણ આંતરિક કર્ણાટક અને આસપાસના વિસ્તાર ઉપર"
     },
     {
-      "detail": "Over East Bangladesh & neighbourhood extending upto 1.5 km above mean sea level persists.",
-      "name": "Upper air cyclonic circulation",
-      "name_gu": "ઉપરી હવાનું ચક્રવાતી પરિભ્રમણ",
-      "where_gu": "પૂર્વ બાંગ્લાદેશ અને આસપાસના વિસ્તાર ઉપર"
+      "detail": "Over Comorin area & neighbourhood at 1.5 km above mean sea level persists.",
+      "name": "Cyclonic circulation",
+      "name_gu": "ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "કોમોરિન વિસ્તાર અને આસપાસના વિસ્તાર ઉપર"
     },
     {
-      "detail": "With core winds of the order upto 147 knots at 12.6 km above mean sea level continues to prevail over Northeast India.",
-      "name": "Subtropical Westerly Jet Stream",
-      "name_gu": "ઉપઉષ્ણકટિબંધીય પશ્ચિમી જેટ સ્ટ્રીમ",
-      "where_gu": "ઉત્તર-પૂર્વ ભારત ઉપર"
+      "detail": "Over south Bay of Bengal off Tamil Nadu coast persists.",
+      "name": "Trough in lower level easterlies",
+      "name_gu": "નીચલા સ્તરના પૂર્વીય પવનોમાં ટ્રફ",
+      "where_gu": "તમિલનાડુ કિનારા પાસે દક્ષિણ બંગાળની ખાડી ઉપર"
     },
     {
-      "detail": "Likely to affect Western Himalayan Region from 6th January 2027.",
-      "name": "Another fresh Western Disturbance",
-      "name_gu": "બીજો નવો પશ્ચિમી વિક્ષોભ",
-      "where_gu": "પશ્ચિમી હિમાલય વિસ્તાર"
+      "detail": "With its axis at 5.8 km above mean sea level roughly along Long. 72°E to the north of Lat. 32°N persists.",
+      "name": "Trough in upper air westerlies",
+      "name_gu": "ઉપરી હવાના પશ્ચિમી પવનોમાં ટ્રફ",
+      "where_gu": "આશરે 72°E રેખાંશથી 32°N અક્ષાંશની ઉત્તરે"
     }
   ]
 }
