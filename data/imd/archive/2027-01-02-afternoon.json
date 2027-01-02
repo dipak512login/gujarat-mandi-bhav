@@ -1,0 +1,90 @@
+{
+  "analysis_based_on_ist": "08:30",
+  "caveats": [
+    "Bulletin prints Date: 02nd January 2027, Time of Issue: 1410 hours IST (MID-DAY); recorded here as 14:10 IST.",
+    "No Gujarat, Saurashtra or Kutch entry in the Day 1 to Day 7 warning sections in this issue, and no fisherman warning for the Gujarat coast; the fisherman section carries only the Arabian Sea bullet above, including the south Pakistan coast on 3rd January.",
+    "Rainfall forecast table columns are 02-Jan to 08-Jan 2027; warning sections are Day 1 to Day 7, 2 to 8 Jan 2027."
+  ],
+  "fetched_at_ist": "2027-01-02T14:52:23+05:30",
+  "gujarat": {
+    "fisherman": "Arabian Sea: Over the Comorin area, adjoining Maldives, along and off the Somalia coast, parts of the southwest and westcentral Arabian Sea, Gulf of Aden, Oman coast and Gulf of Oman during 2nd to 4th January 2027. Over along and off the south Pakistan coast and adjoining northwest Arabian Sea for 3rd January 2027.",
+    "rain": "Gujarat Region: DRY and Saurashtra & Kutch: DRY for every day 2 Jan to 8 Jan 2027 in the rainfall forecast table.",
+    "temperature": "Gradual rise in the minimum temperature likely over Gujarat State by 2-3°C till 03rd and gradual rise by 2-4°C thereafter.",
+    "temperature_gu": "3 જાન્યુઆરી સુધી ગુજરાતમાં લઘુતમ તાપમાનમાં ધીમે ધીમે 2–3° વધારો થવાની અને ત્યારબાદ પણ ધીમે ધીમે 2–4° વધારો થવાની શક્યતા છે.",
+    "warnings": [
+      {
+        "date": "2027-01-02",
+        "warning": null
+      },
+      {
+        "date": "2027-01-03",
+        "warning": null
+      },
+      {
+        "date": "2027-01-04",
+        "warning": null
+      },
+      {
+        "date": "2027-01-05",
+        "warning": null
+      },
+      {
+        "date": "2027-01-06",
+        "warning": null
+      },
+      {
+        "date": "2027-01-07",
+        "warning": null
+      },
+      {
+        "date": "2027-01-08",
+        "warning": null
+      }
+    ]
+  },
+  "issue_date": "2027-01-02",
+  "issue_label": "MID-DAY",
+  "issue_time_ist": "14:10",
+  "schema": 1,
+  "source": "IMD All India Weather Forecast Bulletin",
+  "source_url": "https://city.imd.gov.in/mausam_admin/api/v1/latest/nwfc/aiwfb",
+  "status": "current",
+  "systems": [
+    {
+      "detail": "Now seen as a cyclonic circulation over east Iran & neighbourhood between 3.1 to 5.8 km above mean sea level with a trough aloft in middle tropospheric westerlies with its axis at 5.8 km above mean sea level runs from 64°E/45°N to 56°E/23°N.",
+      "name": "Western Disturbance",
+      "name_gu": "પશ્ચિમી વિક્ષોભ",
+      "where_gu": "પૂર્વ ઈરાન અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "The upper air cyclonic circulation over East Bangladesh & neighbourhood at 1.5 above mean sea level persists.",
+      "name": "Cyclonic circulation",
+      "name_gu": "ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "પૂર્વ બાંગ્લાદેશ અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "An upper air cyclonic circulation lies over northeast Assam & neighbourhood at 3.1 km above mean sea level.",
+      "name": "Cyclonic circulation",
+      "name_gu": "ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "ઉત્તરપૂર્વ આસામ અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "An upper air cyclonic circulation lies over Comorin Area & neighbourhood upto 1.5 km above mean sea level.",
+      "name": "Cyclonic circulation",
+      "name_gu": "ચક્રવાતી પરિભ્રમણ",
+      "where_gu": "કોમોરિન વિસ્તાર અને આસપાસના વિસ્તાર ઉપર"
+    },
+    {
+      "detail": "Subtropical Westerly Jet Stream with core winds of the order upto 136 knots at 13.5 km above mean sea level prevails over Northeast India.",
+      "name": "Subtropical Westerly Jet Stream",
+      "name_gu": "ઉપઉષ્ણકટિબંધીય પશ્ચિમી જેટ પ્રવાહ",
+      "where_gu": "ઉત્તરપૂર્વ ભારત ઉપર"
+    },
+    {
+      "detail": "Another fresh Western Disturbance is likely to affect Western Himalayan Region from 6th January 2027.",
+      "name": "Western Disturbance",
+      "name_gu": "પશ્ચિમી વિક્ષોભ",
+      "where_gu": "પશ્ચિમ હિમાલય વિસ્તારને 6 જાન્યુઆરીથી અસર કરે તેવી શક્યતા"
+    }
+  ]
+}
